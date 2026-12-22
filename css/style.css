@@ -1,0 +1,235 @@
+@import url("https://fonts.googleapis.com/css2?family=Bellota+Text:wght@700&family=Domine:wght@700&display=swap");
+
+:root {
+
+    font-size: 16px;
+
+    /*farben*/
+    --bg-color: #203147;
+    --bg-color2: #5F7287;
+    --primary: #D87F2B;
+    --secondary: #FFFFFF;
+    --text-color: #FFFFFF;
+    --text-color2: #9C8968;
+    --cards-color: #000000;
+
+
+
+    /*abstände*/
+    --ga-big: 15rem;
+    --ga-large: 2rem;
+    --ga-medium: 1rem;
+    --ga-small: 0.5rem;
+
+    /*schriften*/
+    --heading: "Domine", serif;
+    --text: "Bellota Text", sans-serif;
+
+}
+
+
+
+[data-theme="light"] {
+    --bg-color: #80ADE5;
+    --bg-color2: #C2D1E4;
+    --primary: #E6C281;
+    --secondary: #FFFFFF;
+    --text-color: #4B5766;
+    --text-color2: #FFFFFF;
+    --cards-color: #FFFFFF;
+}
+
+
+body{
+    background-color: var(--bg-color);
+    margin: 0;
+}
+
+.container {
+    max-width: 1256px;
+    margin: 0 auto;
+    padding: 0 7.5%;
+}
+
+
+p {
+    font-family: var(--text);
+    font-weight: 700;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: var(--text-color);
+}
+
+
+.title {
+    margin: 12rem auto;
+    font-family: var(--heading);
+    color: var(--primary);
+    font-weight: 700;
+    font-size: clamp(4rem, 25vw, 25rem);
+    line-height: 1;
+    letter-spacing: 0.05em;
+    text-shadow: 5px 7px rgb(0 0 0 / 50%);
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.title span {
+    display: inline-block;       /* nötig, damit transform bei Buchstaben wirkt */
+}
+
+/* Jeder Buchstabe: hoch/runter (translateY) und schräg (rotate) */
+.title span:nth-child(1) { transform: translateY(0)      rotate(-8deg); }  /* M */
+.title span:nth-child(2) { transform: translateY(0.1em)  rotate(3deg);  }  /* A */
+.title span:nth-child(3) { transform: translateY(0.02em) rotate(-4deg); }  /* P */
+.title span:nth-child(4) { transform: translateY(0.07em) rotate(15deg); }  /* S */
+
+/* Überschriften */
+h1, h2, h3 {
+    font-family: var(--heading);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--text-color);
+}
+h1 {
+    font-size: 6rem;
+}
+
+h2 {
+    font-size: 3rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+/* Buttons, Formular, kleine Texte */
+small, button, label, input, textarea {
+    font-family: var(--text);
+    font-weight: 700;
+    font-size: 1.375rem;  /* 22px */
+}
+
+
+.start{
+
+    h2{
+        color: var(--primary);
+        text-shadow: 2px 3px rgb(0 0 0 / 50%);
+        margin: var(--ga-medium);
+    }
+}
+
+.maps-title{
+    align-items: center;
+}
+
+.Karte{
+    overflow: hidden;
+}
+
+.Karte img{
+    display: block;
+    width: 100%;
+    height: auto;}
+
+.myMaps{
+    margin-top: 10rem;
+    background-color: var(--primary);
+    padding-bottom: 5rem;
+    display: flow-root;      /* verhindert, dass der negative Abstand das Orange mit nach oben zieht */
+}
+
+.myStart{
+    text-align: center;
+    margin-top: -7.5em;
+
+    p{
+        max-width: 55rem;
+        margin: -2rem auto;
+
+    }
+}
+
+.map-card{
+    margin-top: var(--ga-big);
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 8rem;
+    align-items: center;
+}
+
+.map-card.ol{
+    grid-template-columns: 1fr 2fr;
+}
+
+.map-text{
+    padding-right: 5rem;
+}
+
+.map-text.ol{
+    padding-left: 5rem;
+    padding-right: 0rem;
+}
+
+.map-side{
+    padding-top: 5rem;
+    justify-self: center;
+    height: 30rem;
+    width: auto;
+    rotate: 8deg;
+
+}
+
+.map-big {
+    grid-column: 1 / -1;             /* über alle Spalten */
+    justify-self: center;
+    width: 90%;
+    rotate: -2deg;
+
+}
+
+.map-big.ol{
+    height: 50rem;
+    width: auto;
+}
+
+
+
+/* Mobile */
+@media (max-width: 600px) {
+    body, p { font-size: 1.0625rem; }      /* 17px */
+    .title  { font-size: 5rem; }        /* 116px */
+    h1      { font-size: 2.5rem; }         /* 40px */
+    h2      { font-size: 1.875rem; }       /* 30px */
+    h3      { font-size: 1.125rem; }       /* 18px */
+    small, button, label, input, textarea { font-size: 0.9375rem; } /* 15px */
+
+    .Karte img{
+        width: 150%;
+        margin-left: -25%;
+    }
+}
+
+@media (max-width: 900px) {
+    .map-side {
+        display: none;
+    }
+    .map-card, .map-card.ol {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+    }
+    .map-text, .map-text.ol{
+        padding: 0 0;
+    }
+
+    .map-big.ol{
+        width: 90%;
+        height: auto;
+    }
+
+    .myStart{
+        margin-top: -3.3rem;
+    }
+}
