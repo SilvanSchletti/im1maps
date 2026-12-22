@@ -52,6 +52,99 @@ body{
 }
 
 
+
+/* ===== Navbar ===== */
+
+/* Fixe, unsichtbare Leiste über die ganze Breite */
+.nav-wrap {
+    position: fixed;
+    top: 24px;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    pointer-events: none;
+}
+
+/* Navbar ans rechte Ende des Containers */
+.nav-wrap .container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Die Leiste */
+.navbar {
+    pointer-events: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 50px;
+    background-color: color-mix(in srgb, var(--bg-color2) 60%, transparent);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 4px 10px rgb(0 0 0 / 25%);
+}
+
+/* Gemeinsame Basis für MAPS und Icon-Knöpfe */
+.nav-pill,
+.nav-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    border: none;
+    border-radius: 50px;
+    background-color: var(--text-color);
+    color: var(--cards-color);
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+/* MAPS-Pille */
+.nav-pill {
+    width: 96px;
+    font-family: var(--text);
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+/* Runde Icon-Knöpfe */
+.nav-icon {
+    width: 48px;
+}
+
+.nav-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Farbwechsel-Knopf */
+.nav-theme {
+    background-color: var(--bg-color);
+    color: var(--secondary);
+}
+
+/* Aktuelle Seite */
+.nav-pill.active,
+.nav-icon.active {
+    color: var(--primary);
+}
+
+/* Hover */
+.nav-pill:hover,
+.nav-icon:hover {
+    background-color: var(--primary);
+    color: var(--text-color);
+    box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+}
+
+
+
 p {
     font-family: var(--text);
     font-weight: 700;
@@ -69,7 +162,7 @@ p {
     font-size: clamp(4rem, 25vw, 25rem);
     line-height: 1;
     letter-spacing: 0.05em;
-    text-shadow: 5px 7px rgb(0 0 0 / 50%);
+    text-shadow: 7px 7px 5px rgb(0 0 0 / 50%);
     text-align: center;
     display: flex;
     justify-content: space-between;
@@ -102,13 +195,15 @@ h2 {
 
 h3 {
     font-size: 1.5rem;
+    color: var(--primary);
 }
 
 /* Buttons, Formular, kleine Texte */
 small, button, label, input, textarea {
     font-family: var(--text);
     font-weight: 700;
-    font-size: 1.375rem;  /* 22px */
+    font-size: 1rem;
+    color: #FFFFFF;
 }
 
 
@@ -116,7 +211,7 @@ small, button, label, input, textarea {
 
     h2{
         color: var(--primary);
-        text-shadow: 2px 3px rgb(0 0 0 / 50%);
+        text-shadow: 3px 3px 3px rgb(0 0 0 / 50%);
         margin: var(--ga-medium);
     }
 }
@@ -174,11 +269,13 @@ small, button, label, input, textarea {
 }
 
 .map-side{
-    padding-top: 5rem;
+    margin-top: 5rem;
     justify-self: center;
     height: 30rem;
     width: auto;
     rotate: 8deg;
+    box-shadow: 10px 10px 10px 5px rgb(0 0 0 / 25%);
+    border-radius: 10px;
 
 }
 
@@ -187,12 +284,52 @@ small, button, label, input, textarea {
     justify-self: center;
     width: 90%;
     rotate: -2deg;
-
+    box-shadow: 10px 10px 10px 5px rgb(0 0 0 / 25%);
+    border-radius: 10px;
 }
 
 .map-big.ol{
     height: 50rem;
     width: auto;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 50px;
+    background-color: var(--bg-color2);
+    color: var(--text-color);;
+    font-family: var(--text);
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background-color 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.button:hover {
+    background-color: var(--primary);
+    color: var(--text-color);
+    box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+}
+
+.button span {
+    display: inline-block;
+    transition: transform 0.15s;
+}
+
+.button:hover span {
+    transform: translateX(5px);   /* Pfeil rutscht beim Hovern 4px nach rechts */
+}
+
+.footer-inner{
+    padding-top: var(--ga-medium);
+    padding-bottom: var(--ga-medium);
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    .button{
+        margin-left: auto;
+    }
 }
 
 
@@ -210,6 +347,15 @@ small, button, label, input, textarea {
         width: 150%;
         margin-left: -25%;
     }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .footer-inner .button {
+        margin-left: 0;
+    }
+
 }
 
 @media (max-width: 900px) {
