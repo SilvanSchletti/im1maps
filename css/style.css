@@ -77,7 +77,7 @@ body{
     display: flex;
     align-items: center;
     gap: 8px;
-    padding: 8px 12px;
+    padding: 8px 8px;
     border-radius: 50px;
     background-color: color-mix(in srgb, var(--bg-color2) 60%, transparent);
     backdrop-filter: blur(20px);
@@ -212,6 +212,7 @@ small, button, label, input, textarea {
         color: var(--primary);
         text-shadow: 3px 3px 3px rgb(0 0 0 / 50%);
         margin: var(--ga-medium);
+        margin-left: 0rem;
     }
 }
 
@@ -228,9 +229,16 @@ small, button, label, input, textarea {
     width: 100%;
     height: auto;}
 
+.orange{
+    background-color: var(--primary);
+}
+
+.bg2{
+    background-color: var(--bg-color2);
+}
+
 .myMaps{
     margin-top: 10rem;
-    background-color: var(--primary);
     padding-bottom: 5rem;
     display: flow-root;      /* verhindert, dass der negative Abstand das Orange mit nach oben zieht */
 }
@@ -278,6 +286,12 @@ small, button, label, input, textarea {
 
 }
 
+.map-card.ol .map-side {
+    height: 20rem;
+    rotate: 0deg;
+    box-shadow: none;
+}
+
 .map-big {
     grid-column: 1 / -1;             /* über alle Spalten */
     justify-self: center;
@@ -291,6 +305,19 @@ small, button, label, input, textarea {
     height: 50rem;
     width: auto;
 }
+
+
+.ol-symbol {
+    transition: color 1s;
+    color: var(--bg-color);
+    height: 20rem;
+    width: auto;
+}
+
+.ol-symbol:hover {
+    color: var(--secondary);       /* optional: Farbe beim Hovern */
+}
+
 
 .button {
     display: inline-block;
@@ -319,6 +346,240 @@ small, button, label, input, textarea {
 .button:hover span {
     transform: translateX(5px);   /* Pfeil rutscht beim Hovern 4px nach rechts */
 }
+
+
+
+.about-hero{
+    min-height: 100svh;          /* Titel + Über mii = Fensterhöhe */
+    display: flex;
+    flex-direction: column;      /* untereinander */
+}
+
+.uebermi{
+    flex: 1;                     /* NEU: nimmt den ganzen restlichen Platz */
+    display: grid;
+    grid-template-columns: 30rem 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.silvan-big{
+    align-self: end;
+    justify-self: center;
+    display: block;
+    width: 80%;
+    height: 40rem;
+    object-fit: cover;
+    object-position: top;
+}
+
+
+
+.about-maps{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 2rem;
+    padding: 4rem 2rem;
+    h2{
+        margin: 1rem 1rem;
+    }
+    p{
+        margin: 1rem 1rem;
+    }
+
+    img{
+        max-height: 20rem;
+        height: 90%;
+        width: 90%;
+        object-fit: cover;
+        border-radius: 30px;
+        border: 10px solid #FFFFFF;
+        align-self: center;
+        justify-self: center;
+    }
+}
+
+.abma-text{
+    align-self: center;
+}
+
+
+
+
+.kontakt-start{
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 4rem;
+    h2{
+        margin: 0;
+        padding-right: 3rem;
+    }
+    p{
+        padding-right: 3rem;
+    }
+}
+
+
+
+
+
+/* Karte um das Formular */
+.kontakt-form{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;                                   /* Abstand zwischen den Feldern */
+    max-width: 600px;
+    padding: 48px;
+    border-radius: 32px;
+    background-color: var(--cards-color);
+}
+
+.kontakt-form h3{
+    margin: 0;
+    font-family: var(--heading);
+    font-size: 2rem;
+    color: var(--text-color);
+}
+
+/* Label + Feld */
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.field label{
+    font-family: var(--text);
+    font-weight: 700;
+    font-size: 1.375rem;                         /* 22px */
+    color: var(--text-color);
+}
+
+.field input,
+.field textarea{
+    font-family: var(--text);
+    font-weight: 700;
+    font-size: 1.375rem;
+    color: var(--text-color);
+    background-color: var(--bg-color2);          /* graublau */
+    border: 2px solid transparent;
+    border-radius: 16px;
+    padding: 18px 24px;
+}
+
+.field input{
+    height: 64px;
+    box-sizing: border-box;
+}
+
+.field textarea{
+    height: 100px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+/* Platzhalter-Text */
+.field input::placeholder,
+.field textarea::placeholder{
+    color: var(--primary);
+}
+
+/* Beim Reinklicken */
+.field input:focus,
+.field textarea:focus{
+    outline: none;
+    border-color: var(--primary);
+}
+
+/* Goldener Knopf */
+.button-gold{
+    align-self: flex-start;
+    border: none;
+    cursor: pointer;
+    background-color: var(--primary);
+    color: var(--secondary);
+}
+
+.button-gold:hover{
+    background-color: var(--text-color);
+    color: var(--cards-color);
+}
+
+
+
+.contact-info{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.contact-info a{
+    font-family: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.contact-info svg{
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: var(--text-color);
+    fill: none;
+    stroke: var(--cards-color);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.contact-info a:hover{
+    color: var(--primary);
+}
+
+.contact-info a:hover svg{
+    background-color: var(--primary);
+    stroke: #ffffff;
+}
+
+.contact-info svg:hover{
+    stroke: #ffffff;
+}
+
+.help{
+    padding: 5rem 0;
+}
+
+.boxen{
+    display: flex;
+    gap: 3rem;
+}
+
+.box{
+    padding: 2rem 2rem;
+    background-color: var(--cards-color);
+    border-radius: 40px;
+    flex: 1;
+    h2{
+        margin: 0;
+        font-size: 2rem;
+    }
+    p{
+        font-size: 1rem;
+    }
+
+
+}
+
+
+
+
+
 
 .footer-inner{
     padding-top: var(--ga-medium);
