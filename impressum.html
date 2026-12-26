@@ -5,8 +5,8 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>MAPS</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>MAPS | Impressum</title>
+    <link rel="stylesheet" href="css/style.css?v=2" />
 </head>
 <body>
 
@@ -14,7 +14,12 @@
 <header class="nav-wrap">
     <div class="container">
         <nav class="navbar">
-            <a href="index.html" class="nav-pill">MAPS</a>
+            <button class="nav-icon menu-btn" aria-label="Menü" onclick="this.parentElement.classList.toggle('open')">☰</button>
+
+            <a href="index.html" class="nav-pill">
+                <span>MAPS</span>
+                <svg class="icon-map" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14"/></svg>
+            </a>
 
             <a href="about.html" class="nav-icon" aria-label="About">
                 <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/></svg>
@@ -24,16 +29,38 @@
                 <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
             </a>
 
-            <button class="nav-icon nav-theme" aria-label="Farbmodus wechseln">
+            <button id="toggle-theme" class="nav-icon nav-theme" aria-label="Farbmodus wechseln">
                 <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
             </button>
         </nav>
     </div>
 </header>
 
-<div class="container about-hero">
+<div class="container">
     <div class="start">
         <h2>Impressum</h2>
+    </div>
+
+    <div class="impressum">
+        <h2>Verantwortlich für diese Website</h2>
+        <p>
+            Silvan Schletti<br>
+            Holzikofenweg 8<br>
+            3007 Bern<br>
+            Schweiz<br>
+            E-Mail: <a href="mailto:silvan.schletti@students.fhgr.ch">silvan.schletti@students.fhgr.ch</a>
+        </p>
+
+        <h2>Datenschutz</h2>
+        <p>Wenn du mir über das Kontaktformular oder per E-Mail schreibst, verwende ich deine Angaben (Name, E-Mail-Adresse und Nachricht) nur, um deine Anfrage zu beantworten. Das Kontaktformular wird über den Dienst <a href="https://form.taxi" target="_blank">form.taxi</a> übermittelt, der mir deine Nachricht per E-Mail weiterleitet. Ich lösche deine Angaben, sobald sie nicht mehr benötigt werden.<br> <br>
+        Die Website wird bei [HOSTING-ANBIETER] gehostet. Beim Aufruf speichert der Server technisch notwendige Daten wie deine IP-Adresse. Die Schriften werden von Google Fonts geladen, dabei wird deine IP-Adresse an Google übermittelt.<br> <br>
+        Du kannst jederzeit Auskunft über deine Daten verlangen oder sie löschen lassen.</p>
+
+        <h2>Urheberrecht</h2>
+        <p>Texte, Fotos und Karten auf dieser Website stammen von mir, sofern nicht anders angegeben, und dürfen nicht ohne meine Zustimmung verwendet werden.<br> <br>
+        Die OL-Karte der Jukola stammt von den Veranstaltern der Jukola-Staffel und wurde zusammen mit meiner Route von <a href="https://www.livelox.com" target="_blank">livelox.com</a> bezogen.<br> <br>
+        Kartendaten der Madeira Hiking Map und der Inselkarte auf der Startseite: © <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap-Mitwirkende</a>.</p>
+
     </div>
 </div>
 
@@ -49,5 +76,6 @@
 
 
 
+<script src="js/theme-toggle.js?v=2"></script>
 </body>
 </html>

@@ -5,8 +5,8 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>MAPS</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>MAPS | About</title>
+    <link rel="stylesheet" href="css/style.css?v=2" />
 </head>
 <body>
 
@@ -14,7 +14,12 @@
 <header class="nav-wrap">
     <div class="container">
         <nav class="navbar">
-            <a href="index.html" class="nav-pill">MAPS</a>
+            <button class="nav-icon menu-btn" aria-label="Menü" onclick="this.parentElement.classList.toggle('open')">☰</button>
+
+            <a href="index.html" class="nav-pill">
+                <span>MAPS</span>
+                <svg class="icon-map" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14"/></svg>
+            </a>
 
             <a href="about.html" class="nav-icon active" aria-label="About">
                 <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/></svg>
@@ -24,7 +29,7 @@
                 <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
             </a>
 
-            <button class="nav-icon nav-theme" aria-label="Farbmodus wechseln">
+            <button id="toggle-theme" class="nav-icon nav-theme" aria-label="Farbmodus wechseln">
                 <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
             </button>
         </nav>
@@ -78,5 +83,6 @@
 
 
 
+<script src="js/theme-toggle.js?v=2"></script>
 </body>
 </html>

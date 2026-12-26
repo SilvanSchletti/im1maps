@@ -141,9 +141,65 @@ body{
     background-color: var(--primary);
     color: var(--text-color);
     box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+    text-decoration: none;
+}
+
+.icon-map{
+    display: none;               /* Desktop: Icon versteckt */
+}
+
+.menu-btn{
+    display: none;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 900px){
+    .navbar{
+        flex-direction: column;
+        border-radius: 32px;
+    }
+    .menu-btn{
+        display: flex;
+    }
+    .navbar > *:not(.menu-btn){
+        display: none;
+    }
+    .navbar.open > *{
+        display: flex;
+    }
+    .nav-pill{
+        width: 48px;             /* rund wie die anderen */
+    }
+    .nav-icon:hover{
+        background-color: #FFFFFF;
+        color: black;
+    }
+    .nav-pill span{
+        display: none;           /* Handy: Text weg */
+    }
+    .icon-map{
+        display: block;          /* Handy: Icon zeigen */
+        width: 22px;
+        height: 22px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linejoin: round;
+    }
 }
 
 
+
+
+a{
+    text-decoration: none;
+    color: var(--primary);
+}
+
+a:hover{
+    color: var(--secondary);
+    text-decoration: underline;
+}
 
 p {
     font-family: var(--text);
@@ -205,15 +261,28 @@ small, button, label, input, textarea {
     color: #FFFFFF;
 }
 
+.begin{
+    min-height: 100vh;      /* Ersatz für alte Browser */
+    min-height: 100svh;     /* fest, ändert sich beim Scrollen nicht */
+}
 
 .start{
-
+    display: flex;
+    flex-direction: column;      /* h2 oben, MAPS darunter */
     h2{
         color: var(--primary);
         text-shadow: 3px 3px 3px rgb(0 0 0 / 50%);
         margin: var(--ga-medium);
         margin-left: 0rem;
     }
+}
+
+.start.begin{
+
+}
+
+.start .title{
+    margin: auto 0;              /* MAPS vertikal in die Mitte vom Rest */
 }
 
 .maps-title{
@@ -229,8 +298,26 @@ small, button, label, input, textarea {
     width: 100%;
     height: auto;}
 
+/* Karte je nach Farbmodus */
+.Karte .karte-light{
+    display: none;                  /* Dark: helle Karte versteckt */
+}
+[data-theme="light"] .Karte .karte-light{
+    display: block;                 /* Light: helle Karte zeigen */
+}
+[data-theme="light"] .Karte .karte-dark{
+    display: none;                  /* Light: dunkle Karte verstecken */
+}
+
 .orange{
     background-color: var(--primary);
+    a{
+        color: var(--bg-color);
+    }
+    a:hover{
+        color: var(--secondary);
+        text-decoration: underline;
+    }
 }
 
 .bg2{
@@ -336,6 +423,7 @@ small, button, label, input, textarea {
     background-color: var(--primary);
     color: var(--text-color);
     box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+    text-decoration: none;
 }
 
 .button span {
@@ -515,6 +603,7 @@ small, button, label, input, textarea {
     display: flex;
     flex-direction: column;
     gap: 24px;
+    align-items: flex-start;
 }
 
 .contact-info a{
@@ -577,6 +666,23 @@ small, button, label, input, textarea {
 }
 
 
+.impressum{
+    margin-top: 5rem;
+    margin-bottom: 3rem;
+    background-color: var(--bg-color2);
+    border-radius: 5rem;
+    padding: 5rem;
+    h2{
+        margin: 0;
+        font-size: 1.25rem;
+    }
+    p{
+        font-size: 1rem;
+        margin-bottom: 3rem;
+    }
+}
+
+
 
 
 
@@ -603,6 +709,13 @@ small, button, label, input, textarea {
     h3      { font-size: 1.125rem; }       /* 18px */
     small, button, label, input, textarea { font-size: 0.9375rem; } /* 15px */
 
+
+
+    .title{
+
+    }
+
+
     .Karte img{
         width: 150%;
         margin-left: -25%;
@@ -611,9 +724,126 @@ small, button, label, input, textarea {
     .footer-inner {
         flex-direction: column;
         align-items: flex-start;
+        margin-bottom: 1rem;
     }
     .footer-inner .button {
         margin-left: 0;
+    }
+
+    .container{
+        padding: 0 24px;                    /* 24px Rand links/rechts */
+    }
+
+    /* ---------- ABOUT ---------- */
+    .about-hero{
+        min-height: auto;                   /* nicht mehr Bildschirmhöhe */
+    }
+
+    .uebermi{
+        grid-template-columns: 1fr;         /* untereinander */
+        gap: 1.5rem;
+        margin-top: 5rem;
+    }
+
+    .uebermi .silvan-big{
+        order: 2;                           /* Bild nach dem Text, wie in Figma */
+        justify-self: center;
+        width: 260px;
+        height: 406px;
+    }
+
+    .about-maps{
+        grid-template-columns: 1fr;         /* Text, dann Bild */
+        gap: 20px;
+        padding: 48px 0;
+    }
+
+    .about-maps img{
+        order: 2;                           /* Bild immer unter dem Text */
+        width: 100%;
+        height: auto;
+        border-radius: 24px;
+    }
+
+    /* ---------- KONTAKT ---------- */
+    .kontakt-start{
+        grid-template-columns: 1fr;         /* Intro, dann Formular */
+        gap: 2rem;
+    }
+
+    .contact-info{
+        gap: 24px;
+    }
+
+    .contact-info a{
+        gap: 14px;
+        font-size: 1.0625rem;               /* 17px */
+    }
+
+    .contact-info svg{
+        width: 42px;
+        height: 42px;
+    }
+
+    .kontakt-form{
+        padding: 28px 24px;
+        gap: 20px;
+        border-radius: 24px;
+    }
+
+    .kontakt-form h3{
+        font-size: 1.625rem;                /* 26px */
+    }
+
+    .field label,
+    .field input,
+    .field textarea{
+        font-size: 1.0625rem;               /* 17px */
+    }
+
+    .field input,
+    .field textarea{
+        padding: 14px 24px;
+    }
+
+    .field input{
+        height: 52px;
+    }
+
+    .field textarea{
+        height: 140px;
+    }
+
+    /* Wie cha ig häufe? */
+    .help{
+        padding: 48px 0;
+    }
+
+    .help h2{
+        margin-bottom: 24px;
+    }
+
+    .boxen{
+        flex-direction: column;             /* Karten untereinander */
+        gap: 16px;
+    }
+
+    .box{
+        padding: 24px;
+    }
+
+    .box h3,
+    .box p{
+        font-size: 1.0625rem;               /* 17px */
+    }
+
+    .box h3{
+        margin-bottom: 12px;
+    }
+
+    .impressum{
+        border-radius: 2rem;
+        padding: 2rem;
     }
 
 }
@@ -625,6 +855,7 @@ small, button, label, input, textarea {
     .map-card, .map-card.ol {
         grid-template-columns: 1fr;
         gap: 4rem;
+        margin-top: 5rem;
     }
     .map-text, .map-text.ol{
         padding: 0 0;
@@ -637,5 +868,9 @@ small, button, label, input, textarea {
 
     .myStart{
         margin-top: -3.3rem;
+        p{
+            margin: 0;
+        }
     }
+
 }
