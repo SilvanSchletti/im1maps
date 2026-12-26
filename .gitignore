@@ -1,1 +1,5 @@
 .idea/*
+
+# grosse Originalbilder nicht hochladen
+img/_original/
+.DS_Store
