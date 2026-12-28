@@ -1,0 +1,317 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" baseProfile="tiny" viewBox="0 0 3507 2480" version="1.2" xmlns:c2pa="http://c2pa.org/manifest">
+ <defs/>
+ <defs/>
+ <defs/>
+ <defs/>
+ <defs/>
+ <defs/>
+ <defs/>
+ <g inkscape:label="Karte 1: Gebeude" stroke-linecap="square" fill-rule="evenodd" stroke-width="1" id="Karte 1: Gebeude" inkscape:groupmode="layer" fill="none" stroke="black" stroke-linejoin="bevel">
+  <g stroke-opacity="1" transform="matrix(1,0,0,1,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="1" transform="matrix(1,0,0,1,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="1" transform="matrix(11.8081,0,0,11.8081,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="1" transform="matrix(11.8081,0,0,11.8081,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g transform="matrix(0.999751,0,0,0.999751,0,0)" fill-opacity="0" fill="#000000" stroke="none" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667">
+   <rect x="0" width="3508" height="2480" y="0"/>
+  </g>
+  <g stroke-opacity="1" transform="matrix(0.999751,0,0,0.999751,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="0" transform="matrix(0.999751,0,0,0.999751,0,0)" stroke-linecap="square" fill-opacity="1" stroke-width="3.07087" fill="#19153f" stroke="#232323" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel">
+   <path fill-rule="evenodd" d="M1399.77,359.519 L1400.29,361.802 L1401.04,361.631 L1401.2,362.292 L1402.48,361.96 L1404.76,361.375 L1408.55,360.786 L1409.97,360.454 L1416.99,358.835 L1416.12,355.095 L1408.59,356.834 L1408.33,355.68 L1401.41,357.279 L1401.75,358.751 L1400.41,359.061 L1400.48,359.354 L1399.77,359.519" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1832.52,480.67 L1835.1,480.896 L1835.93,480.968 L1835.78,482.671 L1837.44,482.815 L1837.6,481.074 L1838.92,481.189 L1839.02,480.054 L1840.53,480.187 L1840.65,478.796 L1839.72,478.712 L1839.83,477.43 L1837.93,477.265 L1837.99,476.583 L1837.13,476.508 L1837.18,475.898 L1836.04,475.799 L1835.97,476.639 L1835.83,478.249 L1832.76,477.981 L1832.52,480.67" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1499.54,450.518 L1500.16,452.365 L1503.01,451.41 L1502.39,449.563 L1499.54,450.518" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1460.45,435.234 L1461.93,437.348 L1462.89,436.677 L1461.41,434.561 L1460.45,435.234" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1465.75,443.517 L1466.36,444.073 L1467.04,443.328 L1466.42,442.772 L1465.75,443.517" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1477.47,477.019 L1478.06,478.588 L1479.09,478.202 L1478.51,476.632 L1477.47,477.019" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1463.2,426.567 L1463.78,429.177 L1464.55,429.006 L1463.97,426.395 L1463.2,426.567" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1451.69,391.992 L1452.08,393.882 L1455.24,393.245 L1454.86,391.353 L1451.69,391.992" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1445.45,399.415 L1446.04,401.269 L1447.1,400.935 L1446.96,400.49 L1448.57,399.987 L1447.88,397.776 L1445.91,398.392 L1446.16,399.194 L1445.45,399.415" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1462.06,477.54 L1462.69,481.424 L1472.33,479.859 L1471.7,475.975 L1462.06,477.54" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1513.34,438.976 L1513.92,441.363 L1516.48,440.74 L1515.9,438.353 L1513.34,438.976" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1544.76,428.78 L1545.29,431.117 L1546.33,430.88 L1545.8,428.545 L1544.76,428.78" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1546.83,977.63 L1548.53,979.958 L1549.66,979.134 L1547.96,976.806 L1546.83,977.63" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1513.76,1040.71 L1515.74,1042.26 L1518.8,1038.36 L1519.66,1037.26 L1517.69,1035.71 L1513.76,1040.71" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1538.51,1041.42 L1540.52,1043.58 L1542,1042.21 L1539.99,1040.04 L1538.51,1041.42" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M2151.64,785.477 L2154.16,787.566 L2155.66,785.751 L2153.15,783.664 L2151.64,785.477" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1735.11,462.613 L1735.98,467.001 L1736.11,467.676 L1741.57,466.588 L1741.15,464.472 L1741.87,464.327 L1741.28,461.383 L1735.11,462.613" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M2118.84,752.945 L2119.88,753.663 L2121.79,750.949 L2120.84,750.258 L2118.84,752.945" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M2133.07,756.492 L2135.56,758.131 L2136.73,756.356 L2134.23,754.719 L2133.07,756.492" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1784.29,460.551 L1787.2,461.999 L1788.13,460.551 L1786.52,459.714 L1786.75,459.034 L1785.61,458.517 L1784.29,460.551" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1429.29,1034.59 L1431.07,1036.7 L1432.52,1035.48 L1430.73,1033.37 L1429.29,1034.59" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1778.11,549.51 L1780.93,551.039 L1782.53,548.076 L1779.71,546.55 L1778.11,549.51" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1796.75,547.313 L1798.33,548.219 L1799.46,546.243 L1797.87,545.339 L1796.75,547.313" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1788.96,548.77 L1791.57,550.438 L1792.83,548.476 L1790.22,546.807 L1788.96,548.77" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1719.02,511.472 L1719.65,513.705 L1721.95,513.05 L1721.32,510.817 L1719.02,511.472" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1739.65,500.779 L1740.38,503.103 L1743.08,502.256 L1742.36,499.935 L1739.65,500.779" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1764.89,498.905 L1765.57,501.05 L1766.03,500.906 L1766.48,502.342 L1768.77,501.617 L1767.64,498.036 L1764.89,498.905" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1748.12,479.13 L1748.87,481.74 L1750.58,481.246 L1749.83,478.635 L1748.12,479.13" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1523.82,434.801 L1524.36,437.199 L1526.37,436.745 L1525.83,434.349 L1523.82,434.801" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1696.24,542.108 L1698.26,544.177 L1699.22,543.235 L1697.2,541.166 L1696.24,542.108" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1673.89,545.843 L1675.25,547.02 L1676.11,546.03 L1674.74,544.856 L1673.89,545.843" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1813.18,523.156 L1815.58,524.687 L1817.53,521.631 L1815.13,520.098 L1813.18,523.156" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1802.86,537.605 L1803.89,538.206 L1804.72,538.687 L1805.25,537.782 L1805.93,536.603 L1804.08,535.521 L1802.86,537.605" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1744.8,527.803 L1745.46,528.706 L1746.88,527.672 L1746.22,526.769 L1744.8,527.803" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1735.33,532.032 L1735.8,532.753 L1737.23,531.813 L1736.75,531.093 L1735.33,532.032" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1717.41,479.751 L1717.71,481.402 L1719.49,481.065 L1719.19,479.43 L1717.41,479.751" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1773.84,494.879 L1774.28,496.046 L1774.51,496.667 L1775.15,496.426 L1775.57,496.267 L1775.49,496.057 L1774.91,494.481 L1773.84,494.879" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1289.83,862.089 L1290.66,863.617 L1294.18,861.705 L1293.36,860.177 L1289.83,862.089" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1344.38,831.793 L1345.35,833.545 L1350.21,830.856 L1349.24,829.106 L1344.38,831.793" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1358.03,828.39 L1358.73,829.657 L1360.02,828.944 L1359.32,827.677 L1358.03,828.39" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1359.09,830 L1359.99,831.362 L1361.28,830.513 L1360.38,829.149 L1359.09,830" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1435.33,759.075 L1435.84,761.206 L1436.92,760.949 L1436.42,758.819 L1435.33,759.075" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1436.29,731.012 L1436.82,732.635 L1438.22,732.175 L1437.69,730.551 L1436.29,731.012" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1525.78,726.995 L1525.8,728.314 L1526.97,728.302 L1526.96,726.984 L1525.78,726.995" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1536.41,678.313 L1538.07,678.755 L1538.93,675.519 L1537.28,675.077 L1536.41,678.313" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M2206.26,1135.96 L2207.88,1136.13 L2208.12,1133.69 L2206.51,1133.53 L2206.26,1135.96" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1420.75,1170.25 L1421.9,1170.5 L1422.28,1168.77 L1421.13,1168.52 L1420.75,1170.25" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1416.99,1157.35 L1418.18,1159.09 L1420.58,1157.45 L1419.39,1155.71 L1416.99,1157.35" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1415.01,1154.7 L1415.79,1155.88 L1416.98,1155.1 L1416.19,1153.91 L1415.01,1154.7" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1428.9,1137.62 L1429.93,1138.41 L1430.54,1137.61 L1429.52,1136.82 L1428.9,1137.62" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1429.12,1143.94 L1430.23,1144.53 L1431.27,1145.07 L1432.56,1142.61 L1431.53,1142.07 L1430.79,1143.46 L1429.69,1142.87 L1429.12,1143.94" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1429.69,1142.87 L1430.79,1143.46 L1431.84,1141.47 L1430.73,1140.88 L1429.69,1142.87" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1450.89,1103.62 L1451.39,1103.76 L1451.63,1102.91 L1451.12,1102.77 L1450.89,1103.62" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1448.84,1101.95 L1449.58,1102.43 L1450.26,1101.4 L1449.53,1100.91 L1448.84,1101.95" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1452.73,1085.14 L1453.95,1085.17 L1453.97,1084.28 L1452.76,1084.25 L1452.73,1085.14" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1489.59,1062.51 L1489.89,1062.79 L1491.57,1064.37 L1492.89,1062.96 L1490.91,1061.1 L1489.97,1062.11 L1489.59,1062.51" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1531.46,1033.29 L1533.92,1036.17 L1535.68,1034.67 L1533.22,1031.79 L1531.46,1033.29" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1611.07,1070.68 L1612.12,1071.52 L1612.75,1070.72 L1611.7,1069.88 L1611.07,1070.68" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1566.03,1071.98 L1567.67,1073.74 L1569.46,1072.07 L1567.81,1070.31 L1566.03,1071.98" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1589.18,1088.85 L1590.83,1091.31 L1592.43,1090.23 L1590.79,1087.78 L1589.18,1088.85" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1582.24,1094.77 L1584,1096.16 L1585.46,1094.31 L1583.69,1092.92 L1582.24,1094.77" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1585.95,1104.24 L1588.11,1105.47 L1589.29,1103.4 L1587.13,1102.17 L1585.95,1104.24" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1589.48,1104.15 L1591.53,1106.59 L1594.36,1104.22 L1592.31,1101.77 L1589.48,1104.15" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1592.69,1107.62 L1594.13,1108.68 L1594.77,1107.8 L1593.33,1106.74 L1592.69,1107.62" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1609.35,1121.24 L1610.24,1121.71 L1610.94,1120.39 L1610.06,1119.92 L1609.35,1121.24" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1615.12,1124.13 L1617.04,1125.43 L1618.24,1123.66 L1616.32,1122.36 L1615.12,1124.13" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1626.72,1137.01 L1628.27,1138.13 L1629.44,1136.5 L1627.89,1135.39 L1626.72,1137.01" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1635.01,1136.97 L1635.88,1137.75 L1637.47,1135.96 L1636.6,1135.19 L1635.01,1136.97" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1655.84,1156.39 L1656.98,1159.27 L1658.95,1158.49 L1657.81,1155.61 L1655.84,1156.39" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1657.95,787.703 L1659.27,788.205 L1659.81,786.782 L1658.49,786.281 L1657.95,787.703" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1676.16,785.127 L1676.75,785.834 L1678.39,784.446 L1677.79,783.741 L1676.16,785.127" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1667.49,786.724 L1669.17,787.577 L1670.51,784.933 L1668.83,784.08 L1667.49,786.724" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1668.88,773.414 L1670.57,773.906 L1670.88,772.831 L1669.19,772.337 L1668.88,773.414" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1679.36,709.585 L1680.56,709.937 L1680.97,708.539 L1679.77,708.187 L1679.36,709.585" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1679.81,714.087 L1680.97,714.439 L1681.5,712.712 L1680.33,712.36 L1679.81,714.087" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1788.31,806.635 L1788.55,807.87 L1790.04,807.585 L1789.81,806.35 L1788.31,806.635" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1788.85,798.137 L1789.33,799.561 L1790.87,799.044 L1790.4,797.62 L1788.85,798.137" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1786.45,823.679 L1787.87,823.922 L1788.23,821.866 L1786.8,821.622 L1786.45,823.679" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1788.15,824.159 L1789.77,824.437 L1790.08,822.651 L1788.45,822.374 L1788.15,824.159" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1799.67,813.498 L1799.69,814.417 L1800.68,814.39 L1800.65,813.474 L1799.67,813.498" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1795.25,819.459 L1796.61,819.493 L1797.44,819.513 L1797.46,818.75 L1796.63,818.73 L1796.66,817.587 L1795.3,817.556 L1795.25,819.459" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1798.02,850.947 L1798.98,852.3 L1800.16,851.462 L1799.21,850.112 L1798.02,850.947" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1795.72,852.051 L1796.78,853.297 L1798.14,852.137 L1797.09,850.891 L1795.72,852.051" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1801.33,857.587 L1802.73,858.368 L1803.2,857.522 L1801.8,856.74 L1801.33,857.587" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1785.19,841.521 L1787.01,841.824 L1787.35,839.778 L1785.53,839.476 L1785.19,841.521" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1787.28,843.777 L1789.09,843.817 L1789.16,840.727 L1787.35,840.686 L1787.28,843.777" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1786.59,837.448 L1788.82,837.853 L1789.07,836.505 L1786.83,836.137 L1786.59,837.448" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1787.78,836.288 L1789.07,836.505 L1789.22,835.599 L1787.94,835.383 L1787.78,836.288" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1784.37,854.638 L1784.89,855.941 L1785.81,855.569 L1785.29,854.264 L1784.37,854.638" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1786.79,853.616 L1787.15,854.158 L1788.3,853.392 L1787.94,852.848 L1786.79,853.616" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1786.43,854.638 L1787.28,855.907 L1788.56,855.054 L1789.15,854.661 L1788.3,853.392 L1787.15,854.158 L1786.43,854.638" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1780.34,854.085 L1781.09,854.469 L1781.56,853.564 L1780.82,853.18 L1780.34,854.085" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1784.4,850.031 L1787.46,850.283 L1787.6,848.579 L1784.54,848.326 L1784.4,850.031" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1793.95,858.407 L1796.37,858.556 L1796.47,856.865 L1794.05,856.718 L1793.95,858.407" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1794.64,861.086 L1794.66,862.933 L1796.27,862.913 L1796.25,861.066 L1794.64,861.086" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1799.19,859.973 L1800.69,860.314 L1801,858.962 L1799.49,858.621 L1799.19,859.973" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1654,814.325 L1656.66,818.768 L1657.77,818.106 L1655.11,813.663 L1654,814.325" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1640.88,824.95 L1642.26,825.69 L1642.98,824.349 L1641.59,823.609 L1640.88,824.95" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1605.41,858.14 L1606.25,858.528 L1607.3,859.009 L1608.12,857.239 L1607.07,856.756 L1607.42,856.011 L1606.58,855.625 L1605.41,858.14" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1613.65,863.536 L1615.46,865.536 L1616.39,864.701 L1614.58,862.701 L1613.65,863.536" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1603.54,872.621 L1605.01,874.113 L1606.42,872.72 L1604.95,871.228 L1603.54,872.621" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1597.37,889.309 L1598.28,889.966 L1598.87,889.158 L1597.96,888.499 L1597.37,889.309" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1598.49,889.991 L1599.45,890.863 L1601.05,889.088 L1600.09,888.217 L1598.49,889.991" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1600.34,885.173 L1601.3,886.009 L1602.24,884.925 L1601.28,884.09 L1600.34,885.173" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1594.61,886.607 L1596.08,888.312 L1597.64,886.966 L1596.18,885.261 L1594.61,886.607" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1575.21,920.692 L1575.69,922.219 L1578.39,921.361 L1577.9,919.835 L1575.21,920.692" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1585.9,945.282 L1586.81,947.914 L1588.12,947.463 L1587.22,944.83 L1585.9,945.282" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1421.42,301.084 L1423.89,300.545 L1423.98,300.226 L1421.72,299.793 L1421.61,300.192 L1421.42,301.084" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1354.85,264.962 L1356.74,265.585 L1356.99,264.806 L1355.1,264.183 L1354.85,264.962" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1352.51,259.487 L1352.63,261.053 L1355.77,260.815 L1355.65,259.252 L1352.51,259.487" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1289.39,519.762 L1290.23,521.972 L1292.47,521.123 L1291.64,518.915 L1289.39,519.762" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1368.5,507.01 L1368.74,507.908 L1370.28,507.484 L1370.03,506.587 L1368.5,507.01" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1365.06,475.734 L1365.13,477.816 L1367.05,477.757 L1366.99,475.675 L1365.06,475.734" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1368.99,485.266 L1370.3,485.284 L1370.33,483.531 L1369.01,483.513 L1368.99,485.266" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1381.49,452.401 L1382.28,454.283 L1383.54,453.756 L1382.75,451.875 L1381.49,452.401" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1385.54,455.54 L1386.43,457.833 L1387.87,457.27 L1386.98,454.978 L1385.54,455.54" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1387.2,469.797 L1390.98,469.892 L1391.04,467.563 L1387.25,467.471 L1387.2,469.797" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1439.65,613.086 L1440.73,613.111 L1440.69,614.974 L1441.81,614.999 L1441.85,613.136 L1441.88,611.585 L1440.77,611.56 L1439.69,611.535 L1439.65,613.086" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1443.33,620.199 L1444.82,620.481 L1445.25,618.259 L1443.75,617.977 L1443.33,620.199" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1459.2,624.23 L1460.2,624.753 L1461.27,622.714 L1460.28,622.191 L1459.2,624.23" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1456.69,623.442 L1457.62,623.819 L1458.28,624.085 L1458.57,623.356 L1457.92,623.089 L1458.21,622.36 L1457.29,621.985 L1456.69,623.442" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1479.78,627.827 L1480.75,629.649 L1481.67,629.157 L1480.69,627.337 L1479.78,627.827" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1481.38,627.039 L1482,627.761 L1483.5,626.467 L1482.87,625.745 L1481.38,627.039" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1494,648.361 L1494.02,649.914 L1498.52,649.844 L1498.49,648.289 L1494,648.361" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1462.82,510.69 L1464.12,512.63 L1465.91,511.429 L1464.61,509.489 L1462.82,510.69" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1450.91,420.973 L1451.61,423.498 L1454.41,422.721 L1453.71,420.196 L1450.91,420.973" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1436.55,430.587 L1437.85,432.655 L1441.31,430.48 L1440.02,428.412 L1436.55,430.587" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1457.82,409.618 L1458.29,411.357 L1459.93,410.915 L1459.46,409.176 L1457.82,409.618" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1484.06,467.299 L1484.32,468.128 L1485.09,467.886 L1485.62,469.587 L1486.38,469.345 L1486.72,469.241 L1485.78,466.256 L1484.68,466.601 L1484.82,467.057 L1484.06,467.299" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1474.28,346.8 L1474.9,347.57 L1476.19,346.54 L1475.57,345.772 L1474.28,346.8" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1550.39,323.87 L1551.39,325.514 L1552.4,324.898 L1551.41,323.251 L1550.39,323.87" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1531.99,307.372 L1533.14,308.086 L1534.07,306.579 L1532.92,305.868 L1531.99,307.372" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1592.77,655.329 L1592.87,657.657 L1595.55,657.535 L1595.45,655.207 L1592.77,655.329" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1566.04,434.186 L1566.58,437.052 L1569.55,436.496 L1569.01,433.631 L1566.04,434.186" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1616.18,442.933 L1617.97,443.305 L1618.65,440.026 L1617.28,439.739 L1616.86,439.654 L1616.18,442.933" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1637.07,508.407 L1639.48,509.29 L1641.31,504.295 L1638.89,503.412 L1637.07,508.407" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1665.93,556.903 L1668.05,558.561 L1669.93,556.151 L1667.8,554.494 L1665.93,556.903" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1692.64,491.984 L1694.28,500.493 L1695.72,500.217 L1694.07,491.706 L1692.64,491.984" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1709.27,455.522 L1713,455.622 L1713.03,454.337 L1709.31,454.235 L1709.27,455.522" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1705.07,455.373 L1708.61,455.47 L1708.67,453.449 L1705.12,453.354 L1705.07,455.373" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1723.22,455.94 L1724.96,455.963 L1724.82,453.779 L1723.28,453.759 L1723.22,455.94" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1729.11,453.388 L1729.17,453.723 L1729.48,455.328 L1732.21,454.804 L1731.84,452.867 L1729.11,453.388" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1731.67,451.338 L1732.36,454.777 L1734.33,454.377 L1733.64,450.94 L1731.67,451.338" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1710.11,431.147 L1711.64,432.287 L1712.23,431.499 L1712.51,431.115 L1710.99,429.977 L1710.11,431.147" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1740.93,422.604 L1742.08,424.22 L1743.72,423.046 L1742.57,421.431 L1740.93,422.604" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1728.82,417.177 L1730.05,418.225 L1731.14,416.944 L1729.91,415.894 L1728.82,417.177" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1717.44,407.069 L1719.46,407.999 L1720.13,406.538 L1718.11,405.61 L1717.44,407.069" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1717.94,395.915 L1718.62,396.077 L1719.01,394.492 L1718.33,394.327 L1717.94,395.915" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1704.99,395.831 L1707,396.893 L1709,393.108 L1706.99,392.046 L1704.99,395.831" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1689.65,399.253 L1691.41,399.508 L1692.13,394.607 L1690.37,394.35 L1689.65,399.253" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1678.95,392.308 L1679.94,392.566 L1680.46,390.578 L1679.48,390.319 L1678.95,392.308" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1668.94,375.181 L1671.14,376.114 L1672.53,372.846 L1670.33,371.913 L1668.94,375.181" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1748.04,444.019 L1749.19,445.624 L1749.93,445.125 L1748.7,443.33 L1748.04,444.019" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1744.07,441.788 L1745.14,442.357 L1746.12,440.507 L1747.22,441.959 L1748.8,440.767 L1746.89,438.251 L1745.32,439.444 L1744.07,441.788" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1767.84,479.835 L1770.2,479.938 L1770.37,476.201 L1768,476.097 L1767.84,479.835" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1773.12,490.238 L1774.75,492.365 L1776.71,490.859 L1775.4,489.145 L1775.08,488.732 L1773.12,490.238" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1751.19,442.429 L1752.87,443.005 L1753.25,441.894 L1751.57,441.318 L1751.19,442.429" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1781.42,458.797 L1784.18,460.233 L1784.73,459.163 L1783.36,458.454 L1784.12,456.042 L1782.45,455.516 L1781.42,458.797" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1777.41,465.745 L1778.43,466.181 L1778.86,465.179 L1777.84,464.743 L1777.41,465.745" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1780.05,475.119 L1780.83,476.16 L1781.87,475.381 L1781.09,474.34 L1780.05,475.119" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1782.22,471.131 L1783.02,472.927 L1784.3,472.358 L1783.5,470.562 L1782.22,471.131" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1768.06,462.164 L1772.2,463.846 L1773.24,464.269 L1773.69,463.157 L1768.51,461.053 L1768.06,462.164" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1792.48,471.698 L1793.69,474.812 L1796.04,473.9 L1794.83,470.786 L1792.48,471.698" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1752.4,450.717 L1753.49,451.539 L1754.84,449.908 L1753.65,449.028 L1752.4,450.717" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1772.84,446.266 L1774.8,446.889 L1775.23,445.88 L1773.33,445.209 L1772.84,446.266" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1758.09,440.313 L1760.3,441.004 L1760.45,440.521 L1761.42,438.357 L1761.06,438.262 L1760.15,438.075 L1759.06,438.12 L1758.09,440.313" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1757.38,442.601 L1759.59,443.294 L1760.3,441.004 L1758.09,440.313 L1757.96,440.731 L1757.41,442.49 L1757.38,442.601" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1766.57,446.031 L1768.89,446.839 L1769.63,444.739 L1767.3,443.931 L1766.96,444.906 L1766.57,446.031" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1782.36,447.964 L1784.61,448.847 L1785.3,447.065 L1783.06,446.184 L1782.83,446.774 L1782.36,447.964" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1784.26,451.202 L1786.26,453.847 L1787.34,452.663 L1786.93,452.431 L1787.9,450.721 L1785.47,449.687 L1784.26,451.202" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1803.05,468.835 L1803.63,470.526 L1804.49,470.233 L1803.92,468.539 L1803.05,468.835" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1822.69,469.456 L1824.17,471.046 L1826.44,468.943 L1824.96,467.353 L1822.69,469.456" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1830.19,467.828 L1830.42,468.169 L1831.08,469.133 L1832.06,468.469 L1832.32,468.86 L1833.38,468.144 L1832.46,466.789 L1831.4,467.505 L1831.17,467.166 L1830.19,467.828" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1826.55,475.074 L1827.76,476.038 L1829.01,474.469 L1827.8,473.505 L1826.55,475.074" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1836.28,462.369 L1836.92,463.837 L1838.6,463.11 L1837.97,461.642 L1836.28,462.369" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1863.07,447.158 L1863.54,448.079 L1865.68,446.968 L1865.2,446.047 L1863.07,447.158" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1857.13,448.942 L1858.07,449.757 L1858.73,450.333 L1860.08,448.772 L1859.42,448.197 L1858.48,447.384 L1857.13,448.942" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1856.19,448.124 L1857.13,448.942 L1858.48,447.384 L1857.54,446.566 L1856.19,448.124" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1845.32,454.154 L1845.83,456.186 L1847.03,455.888 L1846.52,453.854 L1845.32,454.154" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1840.71,474.957 L1841.7,476.662 L1846.36,473.97 L1845.38,472.265 L1840.71,474.957" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1863.51,466.001 L1866.71,466.33 L1867.23,461.288 L1864.03,460.958 L1863.51,466.001" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1842.51,482.35 L1842.55,483.477 L1843.3,483.452 L1843.26,482.328 L1842.51,482.35" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1837.57,483.843 L1837.6,485.037 L1838.57,485.015 L1838.54,483.82 L1837.57,483.843" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1855.39,492.982 L1856.1,493.291 L1856.5,492.381 L1855.78,492.072 L1855.39,492.982" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1918.87,488.063 L1922.82,489.518 L1924.7,484.419 L1924.46,484.328 L1924.81,483.342 L1925.08,483.619 L1932.12,476.693 L1931.47,476.032 L1932.25,475.386 L1932.86,476.332 L1936.24,474.137 L1933.94,470.587 L1930.56,472.782 L1930.77,473.112 L1929.57,474.101 L1929.25,473.778 L1922.21,480.704 L1922.74,481.239 L1921.62,482.068 L1921.25,483.143 L1920.76,482.962 L1918.87,488.063" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1901.83,528.611 L1904.61,529.715 L1905.14,528.376 L1904.22,528.013 L1904.92,526.256 L1903.78,525.807 L1903.09,527.563 L1902.36,527.272 L1901.83,528.611" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M2022.14,626.639 L2025.27,628.296 L2026.41,626.147 L2023.28,624.487 L2022.14,626.639" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1858.36,518.657 L1859.34,519.642 L1860.39,518.601 L1860.03,518.24 L1859.41,517.614 L1858.36,518.657" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1857.47,519.54 L1858.45,520.525 L1859.34,519.642 L1858.36,518.657 L1857.47,519.54" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1849.89,527.837 L1853.65,528.672 L1853.76,528.072 L1853.06,526.615 L1851.55,525.475 L1850.04,527.132 L1849.89,527.837" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1849.13,531.204 L1850.99,531.603 L1851.23,530.495 L1849.36,530.095 L1849.13,531.204" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1787,464.555 L1789.16,465.678 L1789.81,464.418 L1787.65,463.295 L1787,464.555" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1761.49,452.085 L1762.49,452.618 L1763.11,451.455 L1762.11,450.92 L1761.49,452.085" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1831.44,498.241 L1831.99,498.517 L1832.6,497.308 L1832.05,497.033 L1831.44,498.241" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1813.76,509.941 L1815.31,511.113 L1815.95,510.259 L1816.28,509.826 L1814.73,508.654 L1814.4,509.087 L1813.76,509.941" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1805.89,503.627 L1806.9,504.485 L1807.96,503.238 L1806.96,502.38 L1805.89,503.627" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1817.06,507.915 L1818.92,509.43 L1820.58,507.398 L1818.72,505.883 L1817.06,507.915" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1821.49,501.843 L1821.59,501.902 L1823.66,503.137 L1824.17,503.442 L1825.61,501.028 L1822.93,499.429 L1821.71,501.475 L1821.49,501.843" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1802.71,511.829 L1804.42,513.023 L1805.49,511.497 L1803.78,510.3 L1802.71,511.829" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1804.49,508.349 L1806.48,509.658 L1807.6,507.954 L1805.61,506.644 L1804.49,508.349" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1798.59,514.719 L1800.88,516.413 L1802.65,514.015 L1800.36,512.323 L1798.59,514.719" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1786.72,520.376 L1787.9,521.363 L1788.56,520.574 L1787.37,519.585 L1786.72,520.376" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1764.65,566.177 L1766.33,566.304 L1766.7,561.298 L1765.03,561.171 L1764.65,566.177" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1761.39,584.244 L1764.29,584.432 L1764.47,581.74 L1761.56,581.553 L1761.39,584.244" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1781.65,625.311 L1784.28,625.602 L1784.44,624.121 L1781.81,623.83 L1781.65,625.311" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1780.58,617.571 L1783.34,618.334 L1783.63,617.266 L1780.88,616.5 L1780.58,617.571" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1785.46,611.982 L1786.73,611.982 L1786.73,609.961 L1785.46,609.961 L1785.46,611.982" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1784.46,633.099 L1787.19,633.253 L1787.3,631.164 L1784.58,631.01 L1784.46,633.099" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1770.31,615.317 L1773.25,615.812 L1773.62,613.617 L1770.68,613.122 L1770.31,615.317" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1763.54,607.958 L1763.66,608.209 L1764.29,609.607 L1764.56,610.216 L1765.73,609.688 L1765.45,609.078 L1766.8,608.466 L1766.17,607.069 L1765.22,607.498 L1765.11,607.247 L1763.54,607.958" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1747.74,625.004 L1748.63,625.316 L1748.97,624.34 L1748.08,624.029 L1747.74,625.004" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1750.97,592.468 L1751.34,594.81 L1758.35,593.78 L1757.71,595.245 L1758.08,595.408 L1759.46,596.006 L1760.18,594.331 L1760.25,594.18 L1760.85,594.437 L1761.34,593.297 L1761.73,592.418 L1761.13,592.161 L1761.43,591.475 L1761.83,590.553 L1760.08,589.79 L1759.49,591.163 L1759.33,591.181 L1759.1,591.206 L1757.88,591.346 L1750.97,592.468" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1701.52,509.485 L1701.61,509.995 L1702.77,509.794 L1702.68,509.281 L1701.52,509.485" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1701.61,509.995 L1701.7,510.508 L1702.86,510.304 L1702.77,509.794 L1701.61,509.995" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1703.49,506.493 L1703.58,507.005 L1704.74,506.802 L1704.65,506.289 L1703.49,506.493" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1704.13,510.072 L1704.22,510.584 L1705.38,510.381 L1705.29,509.869 L1704.13,510.072" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1745.12,465.368 L1745.2,465.881 L1746.36,465.707 L1746.28,465.192 L1745.12,465.368" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1738.45,459.029 L1738.96,459.075 L1739.06,457.903 L1738.55,457.857 L1738.45,459.029" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1740.6,460.283 L1740.83,461.437 L1741.34,461.335 L1741.11,460.181 L1740.6,460.283" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1734.05,464.817 L1734.15,465.328 L1735.3,465.109 L1735.21,464.598 L1734.05,464.817" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1718.42,483.57 L1718.64,484.724 L1719.15,484.626 L1718.93,483.472 L1718.42,483.57" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1699.59,523.804 L1700.43,524.63 L1700.79,524.26 L1699.95,523.433 L1699.59,523.804" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1699.95,523.433 L1700.79,524.26 L1701.16,523.889 L1700.32,523.065 L1699.95,523.433" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1758.32,587.95 L1758.51,589.11 L1758.99,589.031 L1758.81,587.871 L1758.32,587.95" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1756.87,588.189 L1757.06,589.347 L1757.54,589.268 L1757.35,588.108 L1756.87,588.189" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1755.9,588.347 L1756.09,589.508 L1756.58,589.429 L1756.38,588.268 L1755.9,588.347" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1753.97,588.663 L1754.16,589.824 L1754.64,589.745 L1754.45,588.584 L1753.97,588.663" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1753,588.824 L1753.19,589.984 L1753.67,589.905 L1753.48,588.745 L1753,588.824" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1752.19,604.266 L1753.28,604.698 L1753.46,604.242 L1752.37,603.81 L1752.19,604.266" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1745.82,618.842 L1746.57,619.745 L1746.95,619.431 L1746.19,618.528 L1745.82,618.842" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1745.16,618.822 L1745.91,619.725 L1746.29,619.411 L1745.53,618.508 L1745.16,618.822" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1743.16,618.754 L1743.92,619.657 L1744.29,619.343 L1743.54,618.44 L1743.16,618.754" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1741.84,618.716 L1742.6,619.619 L1742.97,619.305 L1742.22,618.402 L1741.84,618.716" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1746.69,616.207 L1747.44,617.11 L1747.82,616.796 L1747.07,615.893 L1746.69,616.207" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1745.36,616.155 L1746.11,617.058 L1746.49,616.744 L1745.73,615.841 L1745.36,616.155" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1742.71,616.074 L1743.47,616.977 L1743.84,616.663 L1743.09,615.76 L1742.71,616.074" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1741.52,605.872 L1741.84,606.244 L1742.73,605.481 L1742.41,605.109 L1741.52,605.872" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1731.92,603.259 L1732.41,603.262 L1732.41,602.087 L1731.92,602.083 L1731.92,603.259" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1737.6,600.579 L1738.09,600.586 L1738.1,599.409 L1737.62,599.405 L1737.6,600.579" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1711.17,522.232 L1711.83,523.207 L1712.26,522.918 L1711.6,521.941 L1711.17,522.232" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1710.63,519.012 L1711.28,519.987 L1711.71,519.698 L1711.06,518.723 L1710.63,519.012" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1708.9,520.17 L1709.56,521.146 L1709.99,520.857 L1709.33,519.881 L1708.9,520.17" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1709.33,519.881 L1709.99,520.857 L1710.42,520.568 L1709.76,519.59 L1709.33,519.881" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1714.46,521.482 L1714.75,521.916 L1715.72,521.263 L1715.43,520.83 L1714.46,521.482" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1931.74,492.952 L1932.34,493.205 L1932.28,493.343 L1932.92,493.614 L1932.98,493.476 L1933.5,492.25 L1933.89,491.327 L1932.5,490.735 L1932.11,491.658 L1932.26,491.726 L1931.74,492.952" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1508.22,1008.85 L1509.1,1009.51 L1510.25,1007.98 L1509.37,1007.32 L1508.22,1008.85" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1511.1,1008.5 L1512.46,1009.52 L1513.04,1008.75 L1511.68,1007.73 L1511.1,1008.5" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1834.4,460.527 L1835.34,461.414 L1835.88,460.845 L1834.94,459.955 L1834.4,460.527" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1924.63,563.574 L1925.03,563.599 L1925.07,562.899 L1924.67,562.874 L1924.63,563.574" vector-effect="none"/>
+   <path fill-rule="evenodd" d="M1530.25,1030.55 L1530.81,1031.07 L1531.33,1030.51 L1531.05,1030.25 L1530.77,1029.99 L1530.25,1030.55" vector-effect="none"/>
+   </g>
+  <g stroke-opacity="1" transform="matrix(0.999751,0,0,0.999751,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="1" transform="matrix(11.8081,0,0,11.8081,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="1" transform="matrix(11.8081,0,0,11.8081,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="1" transform="matrix(11.8081,0,0,11.8081,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="1" transform="matrix(1,0,0,1,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="1" transform="matrix(11.8081,0,0,11.8081,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="1" transform="matrix(11.8081,0,0,11.8081,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+  <g stroke-opacity="1" transform="matrix(1,0,0,1,0,0)" stroke-linecap="square" stroke-width="1" fill="none" stroke="#000000" font-family=".AppleSystemUIFont" font-weight="400" font-style="normal" font-size="54.1667" stroke-linejoin="bevel"/>
+ </g>
+ <defs/>
+ <metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0MjBmOWZlYy04YmUwLTQ4MjgtYmU5Yy1mMzFhOWViNjk0NmQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaB3l4E1yjkIhSNEpHvNGKvsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkN2Q2MzM1NS05MDkzLTRiZTEtYWU3Ni0zNDczYWMxOTRjMDZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNogGhDMB1ewAVv0S0iQlDwjQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggJngJ3E1L908ov/VnnHv0RWgPjihFXzWY/czTqPjXyFekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOR1l/npKQsinl0HK1T7t0IAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIL9Z5j+VOLE3Gniuq4MO/k07EF1KSt3vA978S1zf1o1MZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GaQOZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQyMGY5ZmVjLThiZTAtNDgyOC1iZTljLWYzMWE5ZWI2OTQ2ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFjOGMyMjVlLWM1MDktNDBmYy04NTIyLTA5NmE3NzJhNTkwNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAmeAncTUv3Tyi/9Wece/RFaA+OKEVfNZj9zNOo+NfIV6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg7N4CWbmy2XCXffr0T9LCOjqDR61ZU6r43WzcNQZgLTOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggOmZVI3R4e3netHP6ddYy2izP5lJHNzJBHHIbg815QK10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHygevvM3QFGKrSfE+bT6LbQxBE5EGkhjFoOgCtOJt/oNlQGv276dTaLuz6dhywSRpVPXLh0N92S0GuY8wXOFe8=</c2pa:manifest>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+   <rdf:Description dc:date="2026-11-12T10:42:49" dc:title="" dc:format="image/svg+xml" dc:identifier="" dc:description="">
+    <dc:creator>
+     <rdf:Bag>
+      <rdf:li>Silvan Schletti</rdf:li>
+     </rdf:Bag>
+    </dc:creator>
+    <dc:publisher>
+     <rdf:Bag>
+      <rdf:li>QGIS 3.40.2-Bratislava</rdf:li>
+     </rdf:Bag>
+    </dc:publisher>
+    <dc:subject>
+     <rdf:Bag/>
+    </dc:subject>
+   </rdf:Description>
+   <cc:Work rdf:about="">
+    <dc:format>image/svg+xml</dc:format>
+    <dc:title/>
+    <dc:date>2026-11-12T10:42:49</dc:date>
+    <dc:identifier/>
+    <dc:description/>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Silvan Schletti</dc:title>
+     </cc:Agent>
+    </dc:creator>
+    <dc:publisher>
+     <cc:Agent>
+      <dc:title>QGIS 3.40.2-Bratislava</dc:title>
+     </cc:Agent>
+    </dc:publisher>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+</svg>

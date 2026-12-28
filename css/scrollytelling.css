@@ -1,0 +1,485 @@
+/* =========================================================
+   SCROLLYTELLING – Karte entsteht Ebene für Ebene
+   Prinzip: Die Karte bleibt stehen (sticky), der Text scrollt
+   darüber. JS setzt nur die Schritt-Nummer, CSS animiert.
+   ========================================================= */
+
+.story {
+    position: relative;
+    background-color: var(--bg-color);      /* gleiche Farbe wie das Meer */
+}
+
+/* ---------- 1. Die Bühne: bleibt beim Scrollen stehen ---------- */
+.story-graphic {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100lvh;                          /* volle Höhe, auch wenn die Adressleiste
+                                                beim Scrollen verschwindet (Handy) */
+    overflow: hidden;                        /* gezoomte Karte nicht überlaufen lassen */
+}
+
+/* ---------- 2. Die Karte ---------- */
+.story-map {
+    /* --breite: so breit, dass die ganze Karte in den Bildschirm passt.
+       Auf dem Handy wird die Karte 3x grösser gebaut (siehe unten),
+       damit sie beim Zoomen scharf bleibt. */
+    --breite: min(100vw, 141.4svh);
+    position: absolute;
+    width: var(--breite);
+    aspect-ratio: 3507 / 2480;               /* Seitenverhältnis der SVG */
+    left: calc(50% - var(--breite) / 2);     /* in der Mitte */
+    top: calc(50% - var(--breite) * 0.3536); /* halbe Höhe = Breite / 1.414 / 2 */
+
+    /* Start: eingezoomt auf die Stadt im Norden (wie in Figma).
+       Ab dem Relief übernimmt das JS und zoomt mit dem Scrollen heraus. */
+    transform: scale(5) translate(0.6%, 33.5%);
+    transition: transform 0.25s ease-out;    /* glättet das Scrollen (Laptop) */
+}
+
+/* Das Meer um die Karte herum: als winziges SVG statt als CSS-Farbe.
+   So rechnet der Browser beide Meerfarben gleich und es gibt keine Kontur. */
+.story-graphic {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1' preserveAspectRatio='none'%3E%3Crect width='1' height='1' fill='%23203147'/%3E%3C/svg%3E") 0 0 / 100% 100%;
+}
+
+[data-theme="light"] .story-graphic {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1' preserveAspectRatio='none'%3E%3Crect width='1' height='1' fill='%2380ade5'/%3E%3C/svg%3E");
+}
+
+/* Alle Ebenen liegen genau übereinander */
+.layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.layer.is-on {
+    opacity: 1;
+}
+
+/* Papier und Meer sind immer da */
+.layer-always {
+    opacity: 1;
+}
+
+/* Das weisse Papier geht bis an den Rand. Etwas zuschneiden,
+   damit am Kartenrand keine helle Linie durchscheint. */
+.papier {
+    clip-path: inset(1%);
+}
+
+/* Meer: dunkel oder hell je nach Farbmodus */
+.sea-light {
+    display: none;
+}
+
+[data-theme="light"] .sea-light {
+    display: block;
+}
+
+[data-theme="light"] .sea-dark {
+    display: none;
+}
+
+/* ---------- 3. Strassen und Gebäude wachsen mit dem Scrollen ---------- */
+.roads svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Jede Strasse hat die Länge 1 (pathLength="1" in der SVG).
+   Strich 1 lang, Lücke 1 lang. Der Offset verschiebt das Muster:
+   bei 1 sieht man nur die Lücke, bei 0 den ganzen Strich.
+   --zeichnen (0 bis 1) kommt aus dem JS und hängt am Scrollen. */
+.roads path {
+    stroke-dasharray: 1 1;
+    stroke-dashoffset: calc(1 - var(--zeichnen, 0));
+}
+
+/* Gebäude: 9 Bilder übereinander. Wie sichtbar jedes ist,
+   bestimmt das JS beim Scrollen (opacity von 0 bis 1). */
+.gebaeude .haus {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+}
+
+/* ---------- 4. Beschriftungen auf der Karte ---------- */
+.story-label {
+    position: absolute;
+    /* left/top kommen aus dem HTML: Position auf der Karte in % */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    /* Die Karte ist 5x vergrössert, die Beschriftung soll das nicht sein.
+       --gegen = 1 / Zoom (Laptop 0.2, Handy 0.6, weil die Karte dort 3x gebaut ist) */
+    transform: scale(var(--gegen, 0.2)) translateY(-50%);
+    transform-origin: 0 0;
+
+    opacity: 0;
+    transition: opacity 1s ease;             /* gleich schnell wie die Ebenen */
+    pointer-events: none;
+}
+
+.story-label.is-active {
+    opacity: 1;                              /* gleichzeitig mit der Ebene */
+}
+
+/* Beim Herauszoomen keine Beschriftungen */
+.story.is-zooming .story-label {
+    opacity: 0;
+}
+
+/* Variante: Schild links vom Punkt (für Stellen am rechten Rand) */
+.story-label.flip {
+    flex-direction: row-reverse;
+    transform: scale(var(--gegen, 0.2)) translate(-100%, -50%);
+}
+
+.story-label.flip .dot {
+    margin-left: 0;
+    margin-right: -7px;
+}
+
+/* Punkt auf der Stelle */
+.story-label .dot {
+    position: relative;
+    flex-shrink: 0;
+    width: 14px;
+    height: 14px;
+    margin-left: -7px;                       /* Punkt genau auf der Koordinate */
+    border-radius: 50%;
+    background-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--secondary);
+}
+
+/* Kurze Linie zwischen Punkt und Schild */
+.story-label .line {
+    width: 36px;
+    height: 2px;
+    background-color: var(--secondary);
+}
+
+/* Das Schild */
+.story-label .tag {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 50px;
+    background-color: var(--bg-color2);      /* gleich wie Textkarten und Legende */
+    box-shadow: 0 6px 20px rgb(0 0 0 / 25%);
+    color: var(--text-color);
+    font-family: var(--text);
+    font-weight: 700;
+    font-size: 1.125rem;
+    white-space: nowrap;
+}
+
+/* ---------- 5. Legende: Linie mit Punkten ----------
+   Die Linie füllt sich beim Scrollen (--fortschritt kommt aus dem JS).
+   Erreichte Punkte werden orange. */
+.story-legend {
+    position: absolute;
+    right: 32px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 24px 28px 24px 24px;
+    border-radius: 24px;
+    background-color: var(--bg-color2);
+    box-shadow: 0 8px 30px rgb(0 0 0 / 25%);
+}
+
+.story-legend ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Graue Linie von Punkt zu Punkt */
+.legend-line {
+    position: absolute;
+    left: 29px;                              /* 24px Rand + halber Punkt */
+    top: 34px;                               /* Mitte vom ersten Punkt */
+    bottom: 34px;                            /* Mitte vom letzten Punkt */
+    width: 2px;
+    background-color: color-mix(in srgb, var(--text-color) 25%, transparent);
+}
+
+/* Der orange Teil, der wächst */
+.legend-fill {
+    width: 100%;
+    height: calc(var(--fortschritt, 0) * 100%);
+    background-color: var(--primary);
+}
+
+/* Legende erst zeigen, wenn die Karte oben angekommen ist */
+.story-legend {
+    transition: opacity 0.4s;
+}
+
+.story.vor-start .story-legend,
+.story.vor-start .story-label {
+    opacity: 0;
+}
+
+.story-legend li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 20px;
+    font-family: var(--text);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text-color);
+    opacity: 0.45;                           /* noch nicht erreicht */
+    transition: opacity 0.4s, color 0.4s;
+}
+
+/* Punkt */
+.story-legend li::before {
+    content: "";
+    flex-shrink: 0;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--bg-color);
+    box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--text-color) 40%, transparent);
+    transition: background-color 0.4s, box-shadow 0.4s, transform 0.4s;
+}
+
+.story-legend li.is-on {
+    opacity: 1;                              /* erreicht */
+}
+
+.story-legend li.is-on::before {
+    background-color: var(--primary);
+    box-shadow: inset 0 0 0 2px var(--primary);
+}
+
+.story-legend li.is-active {
+    color: var(--primary);                   /* gerade aktuell */
+}
+
+.story-legend li.is-active::before {
+    transform: scale(1.4);
+}
+
+/* ---------- 6. Die Textkarten, die vorbeiscrollen ---------- */
+.story-steps {
+    position: relative;
+    z-index: 2;
+    margin-top: -100vh;
+    margin-top: -100lvh;                     /* über die Bühne legen */
+    padding-bottom: 70svh;                   /* am Schluss bleibt die ganze Insel stehen */
+    pointer-events: none;                    /* Klicks gehen durch */
+}
+
+.story-step {
+    box-sizing: border-box;                  /* Abstand innen zählt zur Höhe */
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    padding: 0 max(24px, 6vw);
+}
+
+
+.story-card {
+    max-width: 28rem;
+    padding: 28px 32px;
+    border-radius: 24px;
+    background-color: var(--bg-color2);
+    box-shadow: 0 10px 40px rgb(0 0 0 / 30%);
+    pointer-events: auto;
+
+    opacity: 0.25;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.story-step.is-active .story-card {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.story-card h3 {
+    margin: 0 0 10px;
+    font-family: var(--heading);
+    font-size: 2rem;
+    line-height: 1.15;
+    color: var(--text-color);
+}
+
+.story-card p {
+    margin: 0;
+    font-size: 1.125rem;
+    color: var(--text-color);
+}
+
+/* ---------- Handy (und Tablet hochkant) ---------- */
+@media (max-width: 600px), (max-width: 900px) and (orientation: portrait) {
+    /* Karte 3x grösser bauen und weniger stark vergrössern:
+       so bleibt sie auf dem Handy scharf. Kein Glätten, das ruckelt dort. */
+    .story-map {
+        --breite: calc(3 * min(100vw, 141.4svh));
+        transition: none;
+    }
+
+    .story-label {
+        --gegen: 0.6;
+    }
+
+    /* Legende wird zu einer waagrechten Linie mit Punkten oben links,
+       auf der Höhe vom Burger-Menü. Ohne Wörter, nur der Fortschritt. */
+    .story-legend {
+        top: 40px;
+        left: 16px;
+        right: 92px;                         /* Platz für das Burger-Menü */
+        transform: none;
+        padding: 10px 14px;
+        border-radius: 50px;
+    }
+
+    .story-legend ol {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 0;
+    }
+
+    .story-legend li {
+        font-size: 0;                        /* Wörter ausblenden */
+        gap: 0;
+        height: 12px;
+    }
+
+    .legend-line {
+        top: 50%;
+        bottom: auto;
+        left: 20px;                          /* Mitte vom ersten Punkt */
+        right: 20px;                         /* Mitte vom letzten Punkt */
+        width: auto;
+        height: 2px;
+        transform: translateY(-50%);
+    }
+
+    .legend-fill {
+        width: calc(var(--fortschritt, 0) * 100%);
+        height: 100%;
+    }
+
+    .story-step {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .story-card {
+        width: 100%;
+        max-width: 36rem;                    /* auf dem Tablet nicht zu breit */
+        margin: 0 auto;
+        padding: 20px 22px;
+    }
+
+    /* Der Text scrollt mit, steht aber oben in seinem Abschnitt.
+       So steht er unten im Bild, wenn sein Thema beginnt (bei 75 % der Höhe),
+       und ist schon oben aus dem Bild, bevor das nächste Thema kommt. */
+    .story-step {
+        align-items: flex-start;
+        min-height: 70svh;                   /* kürzer: weniger leeres Scrollen */
+        padding-top: 25vh;
+        padding-top: 25svh;
+    }
+
+    /* Strassen und Gebäude wachsen mit dem Scrollen: dafür mehr Platz */
+    .story-step[data-step="4"],
+    .story-step[data-step="5"] {
+        min-height: 110svh;
+    }
+
+    /* Erster Text: erst wenn die Karte oben angekommen ist */
+    .story-step:first-child {
+        min-height: 120svh;
+        padding-top: 75svh;
+    }
+
+    /* Nicht aktive Texte ausblenden, der aktive blendet weich ein */
+    .story-card {
+        opacity: 0;
+        transform: none;
+        transition: opacity 0.25s ease;
+    }
+
+    /* --sichtbar kommt aus dem JS: wird 0, kurz bevor der Text
+       die Fortschrittsleiste oben erreicht. So fährt er nicht darüber. */
+    .story-step.is-active .story-card {
+        opacity: var(--sichtbar, 1);
+        transform: none;
+    }
+
+    /* Legende: sobald die ganze Insel da ist, nach oben weggleiten */
+    .story-legend {
+        transition: opacity 0.4s, transform 0.5s ease;
+    }
+
+    .story.fertig .story-legend {
+        opacity: 0;
+        transform: translateY(-160%);
+    }
+
+
+    .story-card h3 {
+        font-size: 1.4rem;
+    }
+
+    .story-card p {
+        font-size: 1rem;
+    }
+
+    /* Beschriftungen kürzer, damit sie nicht aus dem Bild ragen */
+    .story-label .line {
+        display: none;
+    }
+
+    .story-label .tag {
+        font-size: 0.9rem;
+        padding: 5px 12px;
+        margin-left: 8px;
+    }
+
+    /* Auf dem Handy: Schild links vom Punkt */
+    .story-label.flip-mobile {
+        flex-direction: row-reverse;
+        transform: scale(var(--gegen, 0.2)) translate(-100%, -50%);
+    }
+
+    .story-label.flip-mobile .dot {
+        margin-left: 0;
+        margin-right: -7px;
+    }
+
+    .story-label.flip .tag,
+    .story-label.flip-mobile .tag {
+        margin-left: 0;
+        margin-right: 8px;
+    }
+}
+
+/* Wer weniger Bewegung eingestellt hat, bekommt keine Animationen */
+@media (prefers-reduced-motion: reduce) {
+    .story-map,
+    .layer,
+    .story-card {
+        transition: none;
+    }
+}
