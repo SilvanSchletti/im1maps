@@ -7,7 +7,6 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>MAPS</title>
     <link rel="stylesheet" href="css/style.css?v=2" />
-    <link rel="stylesheet" href="css/scrollytelling.css" />
 </head>
 <body>
 
@@ -47,131 +46,12 @@
             <span>M</span><span>A</span><span>P</span><span>S</span>
         </h1>
     </div>
+    <div class="Karte">
+        <img class="karte-dark" src="img/Karte_02.svg" alt="Karte der Insel">
+        <img class="karte-light" src="img/Karte_01.svg" alt="Karte der Insel">
+    </div>
+
 </div>
-
-<!-- ================= SCROLLYTELLING ================= -->
-<section class="story" data-step="1">
-
-    <!-- Die Bühne: bleibt stehen -->
-    <div class="story-graphic" role="img" aria-label="Karte der Insel Graciosa, die beim Scrollen Ebene für Ebene entsteht">
-
-        <div class="story-map">
-            <!-- Ebenen von unten nach oben -->
-            <img class="layer layer-always papier" src="img/karte/hintergrund.svg" alt="">
-            <img class="layer" data-from="2" src="img/karte/insel.svg" alt="">
-            <img class="layer" data-from="3" src="img/karte/flaechen.svg" alt="">
-            <img class="layer" data-zoom="0.3" src="img/karte/relief.svg" alt="">
-            <div class="layer roads" data-from="4"></div>
-            <!-- Gebäude in 9 Teilen: 8 zufällige Gruppen im sichtbaren Ausschnitt, dann der Rest -->
-            <div class="layer gebaeude" data-from="5">
-                <img class="haus" src="img/karte/gebaeude-1.svg" alt="">
-                <img class="haus" src="img/karte/gebaeude-2.svg" alt="">
-                <img class="haus" src="img/karte/gebaeude-3.svg" alt="">
-                <img class="haus" src="img/karte/gebaeude-4.svg" alt="">
-                <img class="haus" src="img/karte/gebaeude-5.svg" alt="">
-                <img class="haus" src="img/karte/gebaeude-6.svg" alt="">
-                <img class="haus" src="img/karte/gebaeude-7.svg" alt="">
-                <img class="haus" src="img/karte/gebaeude-8.svg" alt="">
-                <img class="haus" src="img/karte/gebaeude-rest.svg" alt="">
-            </div>
-            <img class="layer layer-always sea-dark" src="img/karte/meer-dunkel.svg" alt="">
-            <img class="layer layer-always sea-light" src="img/karte/meer-hell.svg" alt="">
-
-            <!-- Beschriftungen: left/top = Position auf der Karte -->
-            <div class="story-label flip" data-from="1" style="left: 54.3%; top: 13.8%;">
-                <span class="dot"></span><span class="line"></span>
-                <span class="tag">Meer</span>
-            </div>
-            <div class="story-label" data-from="2" style="left: 50.0%; top: 24.5%;">
-                <span class="dot"></span><span class="line"></span>
-                <span class="tag">Land</span>
-            </div>
-            <div class="story-label flip-mobile" data-from="3" style="left: 48.5%; top: 20.5%;">
-                <span class="dot"></span><span class="line"></span>
-                <span class="tag">Siedlung</span>
-            </div>
-            <div class="story-label flip-mobile" data-from="3" style="left: 53.8%; top: 23.7%;">
-                <span class="dot"></span><span class="line"></span>
-                <span class="tag">Wald</span>
-            </div>
-            <div class="story-label flip" data-from="3" style="left: 55.0%; top: 18.7%;">
-                <span class="dot"></span><span class="line"></span>
-                <span class="tag">Gebüsch</span>
-            </div>
-            <div class="story-label flip" data-from="4" style="left: 55.4%; top: 22.6%;">
-                <span class="dot"></span><span class="line"></span>
-                <span class="tag">Hauptstrasse</span>
-            </div>
-            <div class="story-label" data-from="5" style="left: 50.4%; top: 18.4%;">
-                <span class="dot"></span><span class="line"></span>
-                <span class="tag">Altstadt</span>
-            </div>
-        </div>
-
-        <!-- Legende: Linie mit Punkten -->
-        <div class="story-legend">
-            <div class="legend-line"><div class="legend-fill"></div></div>
-            <ol>
-                <li>Meer</li>
-                <li>Land</li>
-                <li>Flächen</li>
-                <li>Strassen</li>
-                <li>Gebäude</li>
-                <li>Relief</li>
-                <li>Ganze Insel</li>
-            </ol>
-        </div>
-    </div>
-
-    <!-- Die Texte, die darüber scrollen -->
-    <div class="story-steps">
-        <div class="story-step" data-step="1">
-            <div class="story-card">
-                <h3>Wie entsteht eine Karte?</h3>
-                <p>Das ist Graciosa, eine kleine Insel der Azoren. Scroll weiter und schau zu, wie ihre Karte Ebene für Ebene entsteht. Am Anfang gibt es nur das Meer und ein leeres Blatt.</p>
-            </div>
-        </div>
-        <div class="story-step" data-step="2">
-            <div class="story-card">
-                <h3>Zuerst das Land</h3>
-                <p>Die Grundfläche zeigt, wo die Insel ist. Alles Weitere wird darauf aufgebaut.</p>
-            </div>
-        </div>
-        <div class="story-step" data-step="3">
-            <div class="story-card">
-                <h3>Wald, Gebüsch und Siedlung</h3>
-                <p>Jede Bodenbedeckung bekommt ihre eigene Farbe: dunkelgrün für Wald, hellgrün für Gebüsch, beige für Siedlungen.</p>
-            </div>
-        </div>
-        <div class="story-step" data-step="4">
-            <div class="story-card">
-                <h3>Das Strassennetz</h3>
-                <p>Die Strassen verbinden die Orte. Je wichtiger die Strasse, desto breiter die Linie.</p>
-            </div>
-        </div>
-        <div class="story-step" data-step="5">
-            <div class="story-card">
-                <h3>Über 5000 Gebäude</h3>
-                <p>Jedes einzelne Haus ist eingezeichnet. In der Altstadt stehen sie so dicht, dass man die Gassen dazwischen kaum sieht.</p>
-            </div>
-        </div>
-        <div class="story-step" data-step="6">
-            <div class="story-card">
-                <h3>Licht und Schatten</h3>
-                <p>Das Relief macht die Karte plastisch. Mit Schatten wirken Hügel und Vulkane fast dreidimensional.</p>
-            </div>
-        </div>
-        <div class="story-step" data-step="7">
-            <div class="story-card">
-                <h3>Graciosa, Azoren</h3>
-                <p>Erst alle Ebenen zusammen ergeben die fertige Karte der ganzen Insel.</p>
-            </div>
-        </div>
-    </div>
-
-</section>
-<!-- ================ /SCROLLYTELLING ================= -->
-
 
 <div class="orange myMaps">
     <div class="container">
@@ -225,6 +105,5 @@
 
 
 <script src="js/theme-toggle.js?v=2"></script>
-<script src="js/scrollytelling.js"></script>
 </body>
 </html>
