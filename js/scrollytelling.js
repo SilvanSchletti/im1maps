@@ -23,6 +23,13 @@ document.addEventListener("DOMContentLoaded", () => {
             roads.innerHTML = '<img src="img/karte/strasse.svg" alt="">';
         });
 
+    /* ---------- Zoom-Bilder laden ----------
+       Handy bekommt die kleinere Version (spart Speicher). */
+    const klein = window.innerWidth <= 900;
+    story.querySelectorAll(".zoom-bild img").forEach((bild) => {
+        bild.src = klein ? bild.dataset.klein : bild.dataset.gross;
+    });
+
     /* ---------- 2. Schritt anzeigen ---------- */
     function zeigeSchritt(schritt) {
         story.dataset.step = schritt;   // fürs CSS (z.B. Herauszoomen bei 7)
@@ -56,91 +63,162 @@ document.addEventListener("DOMContentLoaded", () => {
 
     zeigeSchritt(1);
 
-    /* ---------- 4. Herauszoomen mit dem Scrollen ----------
-       Zwischen Schritt 5 (Gebäude) und Schritt 7 (ganze Insel)
-       rechnen wir aus, wie weit man gescrollt hat: 0 = Anfang, 1 = Ende.
-       Daraus ergibt sich der Zoom. So steuert das Scrollen den Zoom. */
+    /* ---------- 4. Einmal messen statt bei jedem Bild ----------
+       Positionen abfragen (getBoundingClientRect, offsetHeight) zwingt den
+       Browser, das Layout neu zu berechnen. Passiert das beim Scrollen
+       zwanzigmal pro Bild, ruckelt es. Darum messen wir nur beim Laden und
+       wenn sich die Grösse ändert, und rechnen beim Scrollen nur noch mit
+       scrollY. Das ist reine Mathematik und kostet fast nichts. */
     const karte = story.querySelector(".story-map");
     const zoomElemente = story.querySelectorAll("[data-zoom]");
-    const schritt5 = story.querySelector('.story-step[data-step="5"]');
-    const schritt7 = story.querySelector('.story-step[data-step="7"]');
+    const legende = story.querySelector(".story-legend");
+    const punkte = story.querySelectorAll(".story-legend li");
+    const karten = story.querySelectorAll(".story-step");
+    const texte = story.querySelectorAll(".story-card");
+    const roads2 = roads;
+    const haeuser = story.querySelectorAll(".gebaeude .haus");
+    const handyAbfrage = window.matchMedia("(max-width: 600px), (max-width: 900px) and (orientation: portrait)");
+
+    let masse;   // hier steht alles Gemessene drin
+
+    /* Zeichenfläche fürs Herauszoomen.
+       Statt die riesige Karte (am Laptop 5x Bildschirmbreite) zu verkleinern,
+       malen wir in jedem Bild nur den sichtbaren Ausschnitt auf eine Fläche,
+       die genau so gross ist wie der Bildschirm. Das ist immer gleich wenig
+       Arbeit, egal wie stark gezoomt ist. */
+    const buehne = story.querySelector(".story-graphic");
+    const flaeche = document.createElement("canvas");
+    flaeche.className = "zoom-flaeche";
+    flaeche.setAttribute("aria-hidden", "true");
+    buehne.insertBefore(flaeche, karte);   // direkt vor die Karte
+    const stift = flaeche.getContext("2d");
+    const bildOhne = story.querySelector(".zoom-ohne");
+    const bildMit = story.querySelector(".zoom-mit");
+    let pixel = 1;
+    let letzteZeichnung = "";
+
+    function messen() {
+        const y = window.scrollY;
+        const oben = (el) => el.getBoundingClientRect().top + y;   // Position auf der ganzen Seite
+        masse = {
+            hoehe: window.innerHeight,
+            story: oben(story),
+            schritte: [...karten].map((k) => ({ top: oben(k), h: k.offsetHeight })),
+            texte: [...texte].map((t) => oben(t)),
+            grenze: legende.offsetTop + legende.offsetHeight + 16,
+            ansicht: ansicht(),
+            // für die Zeichenfläche: Grösse der Bühne und der "normalen" Karte
+            buehneB: buehne.clientWidth,
+            buehneH: buehne.clientHeight
+        };
+        masse.kartenB = karte.offsetWidth / masse.ansicht.basis;   // Breite bei Zoom 1
+
+        // Zeichenfläche so gross wie die Bühne, in echten Bildschirm-Pixeln (scharf auf Retina)
+        pixel = Math.min(window.devicePixelRatio || 1, 2);
+        flaeche.width = Math.round(masse.buehneB * pixel);
+        flaeche.height = Math.round(masse.buehneH * pixel);
+        letzteZeichnung = "";   // nach Grössenänderung neu zeichnen
+    }
+
+    /* ---------- 5. Herauszoomen mit dem Scrollen ----------
+       Zwischen Schritt 5 (Gebäude) und Schritt 7 (ganze Insel)
+       rechnen wir aus, wie weit man gescrollt hat: 0 = Anfang, 1 = Ende. */
 
     // Start- und Endansicht. x/y = Position auf der Karte (0–1), zoom = Vergrösserung.
-    // Auf dem Handy: Start etwas tiefer (mehr Land über dem Text) und
-    // am Schluss die Insel grösser, damit sie die Breite füllt.
     function ansicht() {
-        // gleiche Bedingung wie die Media Query im CSS
-        const handy = window.matchMedia("(max-width: 600px), (max-width: 900px) and (orientation: portrait)").matches;
-        // Handy: die Küste (y ≈ 0.12) soll bei etwa 30 % der Bildschirmhöhe stehen,
-        // egal wie hoch das Handy ist. Das rechnet den passenden Mittelpunkt aus.
-        const hoehe = karte.offsetHeight / (handy ? 3 : 1);   // Höhe der "normalen" Karte
+        const handy = handyAbfrage.matches;   // gleiche Bedingung wie die Media Query im CSS
+        // Handy: die Küste (y ≈ 0.12) soll bei etwa 30 % der Bildschirmhöhe stehen
+        const hoehe = karte.offsetHeight / (handy ? 3 : 5);
         const handyY = 0.12 + 0.2 * window.innerHeight / (5 * hoehe);
         return {
-            basis: handy ? 3 : 1,   // Handy: Karte ist im CSS 3x grösser gebaut
+            handy,
+            basis: handy ? 3 : 5,   // so gross ist die Karte im CSS gebaut (Handy 3x, Laptop 5x)
             start: { zoom: 5, x: 0.494, y: handy ? handyY : 0.165 },
             ende:  handy ? { zoom: 1.35, x: 0.519, y: 0.47 }
                          : { zoom: 1,    x: 0.5,   y: 0.5  }
         };
     }
 
-    function zoomen() {
-        const mitte = window.innerHeight / 2;
-        const a = schritt5.getBoundingClientRect();
-        const b = schritt7.getBoundingClientRect();
-        // Start: kurz nach Karte 5 (Gebäude), Ende: Mitte von Karte 7.
-        // So ist das Relief ganz da, wenn sein Text in der Mitte steht.
-        const anfang = a.top + a.height * 0.8;
-        const ende = b.top + b.height / 2;
+    // Wo sollte der Zoom gerade sein? (0 bis 1)
+    function zoomZiel(y) {
+        const mitte = masse.hoehe / 2;
+        const a = masse.schritte[4];   // Karte 5
+        const b = masse.schritte[6];   // Karte 7
+        const anfang = a.top - y + a.h * 0.8;   // kurz nach Karte 5
+        const ende = b.top - y + b.h / 2;       // Mitte von Karte 7
+        return Math.min(1, Math.max(0, (mitte - anfang) / (ende - anfang)));
+    }
 
-        // Fortschritt 0 bis 1 (davor 0, danach 1)
-        let p = (mitte - anfang) / (ende - anfang);
-        p = Math.min(1, Math.max(0, p));
-
-        const { basis, start: s0, ende: s1 } = ansicht();
+    let letzterTransform = "";
+    function zoomAnwenden(p) {
+        const { basis, start: s0, ende: s1 } = masse.ansicht;
 
         // Zoom gleichmässig vom Start- zum Endwert (mit Potenz)
         const zoom = s0.zoom * Math.pow(s1.zoom / s0.zoom, p);
 
-        // Mittelpunkt so wählen, dass um einen festen Punkt herausgezoomt wird.
-        // So rutscht die Karte nicht zuerst zur Seite, sondern geht gleichmässig raus.
+        // Mittelpunkt so wählen, dass um einen festen Punkt herausgezoomt wird
         const anteil = (1 / s1.zoom - 1 / zoom) / (1 / s1.zoom - 1 / s0.zoom); // 1 = Start, 0 = Ende
         const x = s1.x + (s0.x - s1.x) * anteil;
         const y = s1.y + (s0.y - s1.y) * anteil;
 
-        story.classList.toggle("is-zooming", p > 0);   // Beschriftungen ausblenden
+        story.classList.toggle("is-zooming", p > 0);   // Karte aus, Zeichenfläche an
 
-        // Nur neu setzen, wenn sich etwas geändert hat (spart Arbeit beim Scrollen)
-        const neu = `scale(${(zoom / basis).toFixed(4)}) translate(${((0.5 - x) * 100).toFixed(3)}%, ${((0.5 - y) * 100).toFixed(3)}%)`;
-        if (neu !== karte.style.transform) karte.style.transform = neu;
+        if (p > 0) {
+            zeichnen(zoom, x, y, p);
+        } else {
+            // Noch nicht am Zoomen: die echte Karte in der Startansicht
+            const neu = `scale(${(zoom / basis).toFixed(4)}) translate(${((0.5 - x) * 100).toFixed(3)}%, ${((0.5 - y) * 100).toFixed(3)}%)`;
+            if (neu !== letzterTransform) {
+                karte.style.transform = neu;
+                letzterTransform = neu;
+            }
+        }
 
-        // Ebenen mit data-zoom erscheinen erst ab diesem Fortschritt (z.B. Relief bei 1/3)
+        // Legende: Relief-Punkt ab 0.3, orange während dem Zoom
         zoomElemente.forEach((el) => {
             const ab = Number(el.dataset.zoom);
             el.classList.toggle("is-on", p >= ab);
-            el.classList.toggle("is-active", p >= ab && p < 1);   // Legende: orange während dem Zoom
+            el.classList.toggle("is-active", p >= ab && p < 1);
         });
     }
 
-    /* ---------- 5. Legende: Linie füllt sich ----------
-       Jeder Punkt gehört zu einer Textkarte. Wir schauen, zwischen
-       welchen zwei Karten die Bildschirmmitte gerade liegt, und füllen
-       die Linie entsprechend. */
-    const legende = story.querySelector(".story-legend");
-    const punkte = story.querySelectorAll(".story-legend li");
-    const karten = story.querySelectorAll(".story-step");
+    // Malt die Karte so auf die Fläche, wie sie mit diesem Zoom aussehen würde.
+    // x/y = welcher Punkt der Karte (0–1) in der Bildschirmmitte steht.
+    function zeichnen(zoom, x, y, p) {
+        const breite = masse.kartenB * zoom;              // so breit wäre die Karte jetzt
+        const hoehe = breite * 2480 / 3507;              // Seitenverhältnis der Karte
+        const links = masse.buehneB / 2 - breite * x;    // Punkt x kommt in die Mitte
+        const oben = masse.buehneH / 2 - hoehe * y;
 
-    function legendeFuellen() {
-        const mitte = window.innerHeight / 2;
-        // Für jeden Punkt: wo auf dem Bildschirm er erreicht wird.
-        // Schritte 1–5: sobald die Textkarte die Mitte erreicht, also genau
-        // dann, wenn ihre Ebene eingeblendet wird (oberer Rand der Karte).
-        // Relief und Ganze Insel: hängen am Zoom, darum Mitte der Karte.
-        const mitten = [...karten].map((k, i) => {
-            const r = k.getBoundingClientRect();
-            return i < 5 ? r.top : r.top + r.height / 2;
-        });
+        // Relief blendet zwischen 0.3 und 0.4 ein (mit dem Scrollen)
+        const relief = Math.min(1, Math.max(0, (p - 0.3) / 0.1));
 
-        // Wie viele Karten haben die Mitte schon überschritten (mit Kommastellen)
+        // Gleiches Bild wie letztes Mal? Dann nichts tun.
+        const schluessel = `${links.toFixed(2)}|${oben.toFixed(2)}|${breite.toFixed(2)}|${relief.toFixed(3)}`;
+        if (schluessel === letzteZeichnung) return;
+        letzteZeichnung = schluessel;
+
+        stift.setTransform(pixel, 0, 0, pixel, 0, 0);   // in CSS-Pixeln rechnen
+        stift.clearRect(0, 0, masse.buehneB, masse.buehneH);
+        stift.imageSmoothingQuality = "medium";
+
+        if (relief < 1 && bildOhne.complete) {
+            stift.globalAlpha = 1;
+            stift.drawImage(bildOhne, links, oben, breite, hoehe);
+        }
+        if (relief > 0 && bildMit.complete) {
+            stift.globalAlpha = relief;
+            stift.drawImage(bildMit, links, oben, breite, hoehe);
+        }
+        stift.globalAlpha = 1;
+    }
+
+    /* ---------- 6. Legende: Linie füllt sich ---------- */
+    function legendeFuellen(y) {
+        const mitte = masse.hoehe / 2;
+        // Schritte 1–5: oberer Rand der Karte. Relief und Ganze Insel: Mitte der Karte.
+        const mitten = masse.schritte.map((k, i) => (i < 5 ? k.top : k.top + k.h / 2) - y);
+
         let stand = 0;
         for (let i = 0; i < mitten.length - 1; i++) {
             if (mitte >= mitten[i + 1]) {
@@ -150,8 +228,8 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         }
 
-        // Solange die Karte noch nicht oben klebt: Legende verstecken.
-        story.classList.toggle("vor-start", story.getBoundingClientRect().top > 1);
+        // Solange die Karte noch nicht oben klebt: Legende verstecken
+        story.classList.toggle("vor-start", masse.story - y > 1);
 
         const letzter = punkte.length - 1;
         setze(legende, "--fortschritt", stand / letzter);
@@ -162,15 +240,10 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    /* ---------- 6. Strassen und Gebäude wachsen mit dem Scrollen ----------
-       Gleiches Prinzip wie beim Zoom: Fortschritt 0 bis 1 innerhalb
-       einer Textkarte ausrechnen und ans CSS weitergeben. */
-    const schritt4 = story.querySelector('.story-step[data-step="4"]');
-    const haeuser = story.querySelectorAll(".gebaeude .haus");
+    /* ---------- 7. Strassen und Gebäude wachsen mit dem Scrollen ---------- */
 
-    // Wert nur setzen, wenn er sich geändert hat. Jede Änderung zwingt den
-    // Browser neu zu zeichnen – auf dem Handy spart das viel Ruckeln.
-    const letzteWerte = new Map();              // merkt sich den letzten Wert pro Element
+    // Wert nur setzen, wenn er sich geändert hat
+    const letzteWerte = new Map();
     function setze(el, name, wert) {
         const text = String(Math.round(wert * 1000) / 1000);
         const alt = letzteWerte.get(el) || {};
@@ -181,79 +254,99 @@ document.addEventListener("DOMContentLoaded", () => {
         else el.style.setProperty(name, text);
     }
 
-    // Wie weit ist die Bildschirmmitte durch eine Textkarte? (0 bis 1)
-    // von/bis: Anteil der Kartenhöhe, z.B. 0 = oberer Rand, 1 = unterer Rand
-    function fortschrittIn(step, von, bis) {
-        const r = step.getBoundingClientRect();
-        const mitte = window.innerHeight / 2;
-        const p = (mitte - (r.top + r.height * von)) / (r.height * (bis - von));
+    // Wie weit ist die Bildschirmmitte durch Textkarte Nr. nr? (0 bis 1)
+    function fortschrittIn(nr, y, von, bis) {
+        const k = masse.schritte[nr - 1];
+        const p = (masse.hoehe / 2 - (k.top - y + k.h * von)) / (k.h * (bis - von));
         return Math.min(1, Math.max(0, p));
     }
 
-    function wachsen() {
-        // Strassen: werden in den ersten 60 % von Karte 4 gezeichnet,
-        // damit sie fertig sind, bevor die Gebäude kommen
-        setze(roads, "--zeichnen", fortschrittIn(schritt4, 0, 0.6));
+    function wachsen(y, zoomt) {
+        // Strassen: in den ersten 60 % von Karte 4
+        setze(roads2, "--zeichnen", fortschrittIn(4, y, 0, 0.6));
 
-        // Gebäude: die 8 Gruppen im sichtbaren Ausschnitt erscheinen
-        // nacheinander (langsam), am Schluss kommt schnell der Rest.
-        const g = fortschrittIn(schritt5, 0, 0.8);
-        const zoomt = story.classList.contains("is-zooming");
-        const anzahl = haeuser.length - 1;             // 8 Gruppen + Rest
-
+        // Gebäude: 8 Gruppen nacheinander, am Schluss schnell der Rest
+        const g = fortschrittIn(5, y, 0, 0.8);
+        const anzahl = haeuser.length - 1;
         haeuser.forEach((haus, i) => {
-            let start, dauer;
-            if (i < anzahl) {
-                start = (i / anzahl) * 0.8;            // Gruppe 1 bei 0, Gruppe 8 bei 0.7
-                dauer = 0.15;
-            } else {
-                start = 0.85;                          // der Rest: zum Schluss
-                dauer = 0.15;
-            }
-            const sichtbar = zoomt ? 1 : Math.min(1, Math.max(0, (g - start) / dauer));
+            const start = i < anzahl ? (i / anzahl) * 0.8 : 0.85;
+            const sichtbar = zoomt ? 1 : Math.min(1, Math.max(0, (g - start) / 0.15));
             setze(haus, "opacity", sichtbar);
         });
     }
 
-    /* ---------- 7. Handy: Text ausblenden, bevor er die Leiste erreicht ---------- */
-    const texte = story.querySelectorAll(".story-card");
-
-    function textAusblenden() {
-        // Unterkante der Fortschrittsleiste + etwas Abstand.
-        // offsetTop statt getBoundingClientRect: so bleibt die Grenze gleich,
-        // auch wenn die Leiste am Schluss nach oben weggleitet.
-        const grenze = legende.offsetTop + legende.offsetHeight + 16;
+    /* ---------- 8. Handy: Text ausblenden, bevor er die Leiste erreicht ---------- */
+    function textAusblenden(y) {
         let sichtbar = 1;
-        texte.forEach((text) => {
-            const oben = text.getBoundingClientRect().top;
-            // Auf den letzten 80 px vor der Grenze von 1 auf 0 ausblenden
-            sichtbar = Math.min(1, Math.max(0, (oben - grenze) / 80));
-            setze(text, "--sichtbar", sichtbar);
+        masse.texte.forEach((top, i) => {
+            sichtbar = Math.min(1, Math.max(0, (top - y - masse.grenze) / 80));
+            setze(texte[i], "--sichtbar", sichtbar);
         });
-
-        // Erst wenn der letzte Text verschwunden ist: Leiste nach oben weg (Handy)
-        const letzterText = texte[texte.length - 1];
-        story.classList.toggle("fertig", sichtbar === 0 && letzterText.getBoundingClientRect().top < grenze);
+        const letzterTop = masse.texte[masse.texte.length - 1] - y;
+        story.classList.toggle("fertig", sichtbar === 0 && letzterTop < masse.grenze);
     }
 
-    // Alles neu rechnen
-    function allesRechnen() {
-        zoomen();
-        legendeFuellen();
-        wachsen();
-        textAusblenden();
+    /* ---------- 9. Weich nachziehen ----------
+       Früher hat eine CSS-Transition geglättet. Die startet aber bei jedem
+       Scroll-Bild neu und stockt dann. Jetzt läuft der Zoom dem Ziel einfach
+       ein Stück nach: pro Bild holt er einen Teil des Abstands auf.
+       So ist es gleich weich, egal wie unregelmässig gescrollt wird. */
+    const wenigBewegung = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let pJetzt = 0;
+    let letzteZeit = 0;
+    let laeuft = false;
+
+    function bild(zeit) {
+        const y = window.scrollY;
+        const pZiel = zoomZiel(y);
+
+        // Wie viel vom Abstand holen wir auf? Hängt von der Zeit seit dem letzten Bild ab,
+        // damit es bei 60 Hz und 120 Hz gleich schnell ist.
+        const dt = letzteZeit ? Math.min(64, zeit - letzteZeit) : 16;
+        letzteZeit = zeit;
+        const traegheit = masse.ansicht.handy ? 60 : 100;   // ms, Handy etwas direkter
+        const k = wenigBewegung.matches ? 1 : 1 - Math.exp(-dt / traegheit);
+        pJetzt += (pZiel - pJetzt) * k;
+        if (Math.abs(pZiel - pJetzt) < 0.0005) pJetzt = pZiel;
+
+        zoomAnwenden(pJetzt);
+        legendeFuellen(y);
+        wachsen(y, pJetzt > 0);
+        textAusblenden(y);
+
+        // Noch nicht angekommen? Nächstes Bild weiterrechnen.
+        if (pJetzt !== pZiel) {
+            requestAnimationFrame(bild);
+        } else {
+            laeuft = false;
+            letzteZeit = 0;
+        }
     }
 
-    // Beim Scrollen neu rechnen, aber höchstens einmal pro Bild
-    let wartet = false;
-    window.addEventListener("scroll", () => {
-        if (wartet) return;
-        wartet = true;
-        requestAnimationFrame(() => {
-            allesRechnen();
-            wartet = false;
-        });
+    function anstossen() {
+        if (laeuft) return;
+        laeuft = true;
+        requestAnimationFrame(bild);
+    }
+
+    // Neu messen, wenn sich Grössen ändern (Fenster, Handy-Adressleiste, Schrift geladen)
+    function neuMessen() {
+        messen();
+        anstossen();
+    }
+
+    /* ---------- Zoom-Bilder vorher entpacken ----------
+       Sonst entpackt der Browser das WebP erst im Moment, wo das Zoomen
+       beginnt, und das erste Bild hängt kurz. */
+    story.querySelectorAll(".zoom-bild img").forEach((bild) => {
+        if (bild.decode) bild.decode().catch(() => {});
     });
-    window.addEventListener("resize", allesRechnen);
-    allesRechnen();
+
+    messen();
+    window.addEventListener("scroll", anstossen, { passive: true });
+    window.addEventListener("resize", neuMessen);
+    window.addEventListener("load", neuMessen);
+    if (document.fonts) document.fonts.ready.then(neuMessen);
+    new ResizeObserver(neuMessen).observe(story);
+    anstossen();
 });

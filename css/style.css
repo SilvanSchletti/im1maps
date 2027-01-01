@@ -148,9 +148,32 @@ body{
     display: none;               /* Desktop: Icon versteckt */
 }
 
+/* Burgermenü nur mit CSS:
+   Eine unsichtbare Checkbox merkt sich, ob das Menü offen ist.
+   Das <label> ist der sichtbare Knopf: ein Klick darauf hakt die Checkbox an oder ab. */
+.menu-toggle{
+    display: none;               /* Laptop: braucht es nicht */
+}
+
 .menu-btn{
     display: none;
     font-size: 1.5rem;
+}
+
+/* Tastatur: Rahmen um den Knopf, wenn die Checkbox fokussiert ist */
+.menu-toggle:focus-visible + .menu-btn{
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+/* Offen: ☰ wird zu ✕ */
+.menu-toggle:checked + .menu-btn{
+    font-size: 0;                /* ☰ ausblenden */
+}
+
+.menu-toggle:checked + .menu-btn::after{
+    content: "✕";
+    font-size: 1.3rem;
 }
 
 @media (max-width: 900px){
@@ -161,10 +184,19 @@ body{
     .menu-btn{
         display: flex;
     }
-    .navbar > *:not(.menu-btn){
+    /* Checkbox: unsichtbar, aber mit der Tastatur erreichbar */
+    .menu-toggle{
+        display: block;
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+    }
+    /* Zu: alles ausser Knopf und Checkbox verstecken */
+    .navbar > *:not(.menu-btn):not(.menu-toggle){
         display: none;
     }
-    .navbar.open > *{
+    /* Offen (Checkbox angehakt): alles zeigen. :has() = "enthält" */
+    .navbar:has(.menu-toggle:checked) > *:not(.menu-toggle){
         display: flex;
     }
     .nav-pill{
@@ -873,4 +905,42 @@ small, button, label, input, textarea {
         }
     }
 
+}
+
+
+
+/* ===== Grossansicht der Kartenbilder (nur CSS) =====
+   Gleicher Trick wie beim Burgermenü: eine unsichtbare Checkbox.
+   Klick aufs kleine Bild = angehakt = Grossansicht. Klick auf die Grossansicht = wieder zu. */
+
+.zoom-toggle{
+    display: none;               /* Checkbox unsichtbar */
+}
+
+.zoom-klein{
+    display: contents;           /* das Label selbst ist unsichtbar, das Bild bleibt im Grid */
+    cursor: zoom-in;             /* Lupe mit + als Mauszeiger */
+}
+
+.lightbox{
+    display: none;               /* zu: versteckt */
+    position: fixed;             /* über die ganze Seite, bleibt beim Scrollen */
+    inset: 0;
+    z-index: 200;                /* über der Navbar */
+    place-items: center;         /* Bild in die Mitte */
+    padding: 2rem;
+    background-color: rgb(0 0 0 / 85%);
+    cursor: zoom-out;            /* Lupe mit − : Klick schliesst */
+}
+
+.lightbox img{
+    max-width: calc(100vw - 4rem);   /* nie breiter als der Bildschirm */
+    max-height: calc(100vh - 4rem);  /* nie höher als der Bildschirm */
+    object-fit: contain;         /* ganzes Bild zeigen, nicht verzerren */
+    border-radius: 10px;
+}
+
+/* offen: wenn in der Karte eine angehakte Checkbox ist */
+.map-card:has(.zoom-toggle:checked) .lightbox{
+    display: grid;
 }

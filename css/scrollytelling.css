@@ -21,10 +21,11 @@
 
 /* ---------- 2. Die Karte ---------- */
 .story-map {
-    /* --breite: so breit, dass die ganze Karte in den Bildschirm passt.
-       Auf dem Handy wird die Karte 3x grösser gebaut (siehe unten),
-       damit sie beim Zoomen scharf bleibt. */
-    --breite: min(100vw, 141.4svh);
+    /* Die Karte wird gleich in der eingezoomten Grösse gebaut (5x so breit
+       wie der Bildschirm). So muss der Browser sie nie vergrössern und sie
+       bleibt immer scharf, auch beim Einblenden. Zum Herauszoomen wird sie
+       nur verkleinert. Auf dem Handy 3x (siehe unten), das spart Speicher. */
+    --breite: calc(5 * min(100vw, 141.4svh));
     position: absolute;
     width: var(--breite);
     aspect-ratio: 3507 / 2480;               /* Seitenverhältnis der SVG */
@@ -33,8 +34,8 @@
 
     /* Start: eingezoomt auf die Stadt im Norden (wie in Figma).
        Ab dem Relief übernimmt das JS und zoomt mit dem Scrollen heraus. */
-    transform: scale(5) translate(0.6%, 33.5%);
-    transition: transform 0.25s ease-out;    /* glättet das Scrollen (Laptop) */
+    transform: scale(1) translate(0.6%, 33.5%);
+    /* geglättet wird im JS (weich nachziehen), nicht mit transition */
 }
 
 /* Das Meer um die Karte herum: als winziges SVG statt als CSS-Farbe.
@@ -111,6 +112,65 @@
     opacity: 0;
 }
 
+/* Beim Herauszoomen: statt der vielen Ebenen nur ein fertiges Bild zeigen.
+   will-change sagt dem Browser: dieses Bild wird bewegt, bereite es
+   einmal vor und schiebe es dann nur noch herum (läuft auf der Grafikkarte). */
+.zoom-bild {
+    position: absolute;
+    inset: 0;
+    visibility: hidden;
+}
+
+.zoom-bild img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    will-change: transform;
+}
+
+.zoom-mit {
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.zoom-mit.is-on {
+    opacity: 1;                              /* Relief blendet ein */
+}
+
+/* Während dem Zoomen: Bild zeigen, Ebenen verstecken */
+.story.is-zooming .zoom-bild {
+    visibility: visible;
+}
+
+.story.is-zooming .layer {
+    visibility: hidden;
+}
+
+/* Neu: Beim Zoomen malt das JS auf diese Fläche (so gross wie der Bildschirm).
+   Die riesige Karte wird dann ganz versteckt, die Grafikkarte muss sie nicht bewegen. */
+.zoom-flaeche {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    visibility: hidden;
+}
+
+.story.is-zooming .zoom-flaeche {
+    visibility: visible;
+}
+
+.story.is-zooming .story-map {
+    visibility: hidden;
+}
+
+/* Die Zoom-Bilder sind nur noch Vorlagen zum Abmalen: nie selbst zeigen */
+.story .zoom-bild,
+.story.is-zooming .zoom-bild {
+    display: none;
+}
+
 /* ---------- 4. Beschriftungen auf der Karte ---------- */
 .story-label {
     position: absolute;
@@ -119,9 +179,10 @@
     align-items: center;
     gap: 10px;
 
-    /* Die Karte ist 5x vergrössert, die Beschriftung soll das nicht sein.
-       --gegen = 1 / Zoom (Laptop 0.2, Handy 0.6, weil die Karte dort 3x gebaut ist) */
-    transform: scale(var(--gegen, 0.2)) translateY(-50%);
+    /* Gleicht die Vergrösserung der Karte aus, damit die Schrift normal gross ist.
+       Laptop: Karte ist schon in voller Grösse gebaut, also 1.
+       Handy: Karte ist 3x gebaut und wird noch 5/3 vergrössert, also 0.6. */
+    transform: scale(var(--gegen, 1)) translateY(-50%);
     transform-origin: 0 0;
 
     opacity: 0;
@@ -141,7 +202,7 @@
 /* Variante: Schild links vom Punkt (für Stellen am rechten Rand) */
 .story-label.flip {
     flex-direction: row-reverse;
-    transform: scale(var(--gegen, 0.2)) translate(-100%, -50%);
+    transform: scale(var(--gegen, 1)) translate(-100%, -50%);
 }
 
 .story-label.flip .dot {
@@ -460,7 +521,7 @@
     /* Auf dem Handy: Schild links vom Punkt */
     .story-label.flip-mobile {
         flex-direction: row-reverse;
-        transform: scale(var(--gegen, 0.2)) translate(-100%, -50%);
+        transform: scale(var(--gegen, 1)) translate(-100%, -50%);
     }
 
     .story-label.flip-mobile .dot {
